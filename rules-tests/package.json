@@ -1,0 +1,15 @@
+{
+  "name": "tc300-rules-tests",
+  "private": true,
+  "type": "module",
+  "description": "Tests for tc300-site/firestore.rules: every browser write and every worker write, allowed and denied.",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore,auth --project demo-tc300 \"node --test --test-concurrency=1 rules.test.mjs && python worker_e2e.py\"",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-tc300 \"node --test rules.test.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "firebase": "^11.6.1",
+    "firebase-tools": "^14.0.0"
+  }
+}
