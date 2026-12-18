@@ -1,7 +1,7 @@
 """Minimal Firestore + Firebase Auth REST client.
 
 Only what the worker needs: anonymous sign-up, token refresh, get/list/runQuery,
-transactions (beginTransaction/commit) and field transforms (REQUEST_TIME, increment).
+guarded writes (commit with an updateTime precondition) and field transforms (REQUEST_TIME, increment).
 Every call to Google's servers sends the Referer header the project's API key is
 restricted to. Against the local emulator no Referer or real token is needed.
 """
@@ -34,8 +34,10 @@ class FirestoreError(RuntimeError):
         return self.status == 403
 
     @property
-    def aborted(self) -> bool:  # transaction contention
-        return self.status == 409
+    def conflict(self) -> bool:
+        """Somebody else changed the document first (updateTime precondition), or the server saw contention."""
+        err = self.body.get("error") if isinstance(self.body, dict) else None
+        return self.status == 409 or (isinstance(err, dict) and err.get("status") == "FAILED_PRECONDITION")
 
 
 class ServerTime:
@@ -220,13 +222,7 @@ class Firestore:
         return f"{self.root}/{DATA_PATH}/{collection}/{doc_id}"
 
     # ------------------------------------------------------------ reads
-    def get(self, collection: str, doc_id: str, transaction: str | None = None) -> dict | None:
-        if transaction:
-            # Reads inside a transaction use batchGet (a plain GET with ?transaction= hangs on the emulator).
-            body = self._req("POST", f"{self.s.ep.firestore}/{self.root}:batchGet",
-                             json={"documents": [self.name(collection, doc_id)], "transaction": transaction})
-            found = next((x["found"] for x in body if "found" in x), None)
-            return _doc(found) if found else None
+    def get(self, collection: str, doc_id: str) -> dict | None:
         try:
             body = self._req("GET", f"{self.s.ep.firestore}/{self.name(collection, doc_id)}")
         except FirestoreError as e:
@@ -295,19 +291,10 @@ class Firestore:
         return []
 
     # ------------------------------------------------------------ writes
-    def begin_transaction(self) -> str:
-        body = self._req("POST", f"{self.s.ep.firestore}/{self.root}:beginTransaction",
-                         json={"options": {"readWrite": {}}})
-        return body["transaction"]
-
-    def rollback(self, transaction: str) -> None:
-        try:
-            self._req("POST", f"{self.s.ep.firestore}/{self.root}:rollback", json={"transaction": transaction})
-        except FirestoreError:
-            pass
-
+    # No beginTransaction: the live database refuses it (403) for identities like ours, although the emulator allows it.
+    # A write that depends on what was read names the version it read (unchanged_since) and fails if that changed.
     def write_update(self, collection: str, doc_id: str, data: dict, *, mask: bool = True,
-                     exists: bool | None = None) -> dict:
+                     exists: bool | None = None, unchanged_since: str | None = None) -> dict:
         """Build one Write. mask=True: only touch the given top-level fields (like updateDoc/merge)."""
         plain, transforms = split_fields(data)
         w: dict = {"update": {"name": self.name(collection, doc_id),
@@ -316,15 +303,14 @@ class Firestore:
             w["updateMask"] = {"fieldPaths": [_quote(k) for k in plain.keys()]}
         if transforms:
             w["updateTransforms"] = [{**t, "fieldPath": _quote_path(t["fieldPath"])} for t in transforms]
-        if exists is not None:
+        if unchanged_since:
+            w["currentDocument"] = {"updateTime": unchanged_since}
+        elif exists is not None:
             w["currentDocument"] = {"exists": exists}
         return w
 
-    def commit(self, writes: list[dict], transaction: str | None = None) -> dict:
-        payload: dict = {"writes": writes}
-        if transaction:
-            payload["transaction"] = transaction
-        return self._req("POST", f"{self.s.ep.firestore}/{self.root}:commit", json=payload)
+    def commit(self, writes: list[dict]) -> dict:
+        return self._req("POST", f"{self.s.ep.firestore}/{self.root}:commit", json={"writes": writes})
 
     def update(self, collection: str, doc_id: str, data: dict) -> dict:
         return self.commit([self.write_update(collection, doc_id, data, exists=True)])

@@ -126,11 +126,10 @@ class DeskClient:
 
     # -------------------------------------------------------------- lease / heartbeat / release
     def lease(self, unit_id: str, stage: int = 1) -> tuple[str, dict]:
-        """Transaction: take the lease only if the candidate is still open (no stealing).
+        """Take the lease only if the candidate is open and nobody changed it since we read it (no stealing).
         stage=2: a Stage-1 pass for the independent re-check (see stage2_eligible)."""
-        tx = self.fs.begin_transaction()
         try:
-            doc = self.fs.get("candidates", unit_id, transaction=tx)
+            doc = self.fs.get("candidates", unit_id)
             if doc is None:
                 raise LeaseTaken("candidate no longer exists")
             ok = stage1_eligible(doc) if stage == 1 else stage2_eligible(doc, self.uid)
@@ -140,16 +139,12 @@ class DeskClient:
             lease_id = "ls_" + _token(10)
             w = self.fs.write_update("candidates", unit_id, {
                 "status": "in_work", "leasedBy": self.handle, "leaseUid": self.uid,
-                "leaseId": lease_id, "leasedAt": SERVER_TIME}, exists=True)
-            self.fs.commit([w], transaction=tx)
+                "leaseId": lease_id, "leasedAt": SERVER_TIME}, unchanged_since=doc["_updateTime"])
+            self.fs.commit([w])
             return lease_id, doc
         except FirestoreError as e:
-            self.fs.rollback(tx)
-            if e.aborted or e.permission_denied:
+            if e.conflict or e.permission_denied:
                 raise LeaseTaken(str(e)) from e
-            raise
-        except LeaseTaken:
-            self.fs.rollback(tx)
             raise
 
     def heartbeat(self, unit_id: str) -> None:

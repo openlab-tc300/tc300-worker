@@ -220,7 +220,7 @@ What the worker may write (enforced by the rules):
 | Action | Allowed when |
 |---|---|
 | Propose (`source: 'worker'`) | has a CIF (≤ 2000 characters), AI-guess fields are null, status open or leased to itself |
-| Lease | candidate is `conjecture`, `checked` (AI-screened) or has an expired lease; done in a transaction |
+| Lease | candidate is `conjecture`, `checked` (AI-screened) or has an expired lease; refused if it changed since it was read |
 | Heartbeat | it holds the lease |
 | Release | it holds the lease; back to `conjecture` (or `checked` if the AI numbers pass), optional `mlSkip` |
 | Submit Stage 1 | it holds the lease, no Stage 1 result yet, only `ml*` + status + lease fields + `refereeLog`, status must match the ML numbers |

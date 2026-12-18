@@ -91,6 +91,8 @@ def cmd_whoami(args):
 def cmd_handle(args):
     if not HANDLE_RE.match(args.handle):
         sys.exit("A handle is @ followed by 2-31 letters, digits, _ . or -")
+    if re.search("openlab|tc300|admin|maintainer|moderator|official", args.handle, re.I):
+        sys.exit("Names that sound like the project's own (openlab, tc300, admin, official...) are reserved. Pick another.")
     cfg, fs, _ = connect(args)
     prof = cfg.profile(f"emulator:{args.project}" if args.emulator else "live")
     prof["handle"] = args.handle

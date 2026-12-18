@@ -154,22 +154,17 @@ class JobDesk:
         return sorted(docs, key=lambda d: (-len(result_uids(d)), d["natoms"]))
 
     def lease(self, jid: str, max_gb: float) -> dict:
-        tx = self.fs.begin_transaction()
         try:
-            doc = self.fs.get(JOBS, jid, transaction=tx)
+            doc = self.fs.get(JOBS, jid)
             if doc is None or not eligible(doc, self.desk.uid, max_gb):
                 raise LeaseTaken("already taken")
             self.fs.commit([self.fs.write_update(JOBS, jid, {
                 "status": "in_work", "leasedBy": self.desk.handle, "leaseUid": self.desk.uid, "leaseId": "ls_" + _token(10),
-                "leasedAt": SERVER_TIME}, exists=True)], transaction=tx)
+                "leasedAt": SERVER_TIME}, unchanged_since=doc["_updateTime"])])
             return doc
         except FirestoreError as e:
-            self.fs.rollback(tx)
-            if e.aborted or e.permission_denied:
+            if e.conflict or e.permission_denied:
                 raise LeaseTaken(str(e)) from e
-            raise
-        except LeaseTaken:
-            self.fs.rollback(tx)
             raise
 
     def heartbeat(self, jid: str) -> None:
