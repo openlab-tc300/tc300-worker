@@ -1,0 +1,653 @@
+[
+ {
+  "name": "MgB2",
+  "set": "validation",
+  "expected": "stable",
+  "mace": {
+   "eHullMeV": 3.5,
+   "imag": 0,
+   "status": "ml_stable",
+   "hullDistMeV": 3.5,
+   "supercell": "4x4x3",
+   "seconds": 26
+  },
+  "stage1": {
+   "eHullMeV": 3.5,
+   "imaginaryModes": 0,
+   "supercell": "4x4x3",
+   "refSource": "Materials Project OPTIMADE, 5 of 27 structures, MP E_hull<=50 meV"
+  },
+  "orb": {
+   "eHullMeV": 0.0,
+   "hullDistMeV": 0.0,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "4x4x4",
+   "supercellDiffers": true,
+   "qMesh": "14x14x10",
+   "relaxedSG": "P6/mmm",
+   "inSG": "P6/mmm",
+   "volumeChangePct": -0.8,
+   "nRefPhases": 5,
+   "hullConfidence": "high: MP 5 (full-system 3) + generated 0; MP-hull dist +0 meV/atom",
+   "inputPressureGPa": -1.2,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 3.5,
+   "imaginaryModes": 0,
+   "hullCompletion": false,
+   "seconds": 5
+  },
+  "reproOk": true,
+  "deltaEHullMeV": -3.5,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 32,
+  "wallS": 32
+ },
+ {
+  "name": "MgH2",
+  "set": "validation",
+  "expected": "stable",
+  "mace": {
+   "eHullMeV": 0.0,
+   "imag": 0,
+   "status": "ml_stable",
+   "hullDistMeV": -0.0,
+   "supercell": "4x3x3",
+   "seconds": 6
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "supercell": "4x3x3",
+   "refSource": "Materials Project OPTIMADE, 3 of 34 structures, MP E_hull<=50 meV"
+  },
+  "orb": {
+   "eHullMeV": 0.0,
+   "hullDistMeV": -0.0,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "5x3x3",
+   "supercellDiffers": true,
+   "qMesh": "8x8x12",
+   "relaxedSG": "P4_2/mnm",
+   "inSG": "P4_2/mnm",
+   "volumeChangePct": 0.2,
+   "nRefPhases": 3,
+   "hullConfidence": "medium: MP 3 (full-system 1) + generated 0; MP-hull dist -0 meV/atom",
+   "inputPressureGPa": 1.0,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": false,
+   "seconds": 5
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 0.0,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 22,
+  "wallS": 22
+ },
+ {
+  "name": "H3S (150 GPa geometry)",
+  "set": "validation",
+  "expected": "unstable at 0 GPa",
+  "mace": {
+   "eHullMeV": 499.8,
+   "imag": 0,
+   "status": "refuted",
+   "hullDistMeV": 499.8,
+   "supercell": "3x3x3",
+   "seconds": 5
+  },
+  "stage1": {
+   "eHullMeV": 499.8,
+   "imaginaryModes": 0,
+   "supercell": "3x3x3",
+   "refSource": "Materials Project OPTIMADE, 4 of 53 structures, MP E_hull<=50 meV"
+  },
+  "orb": {
+   "eHullMeV": 857.3,
+   "hullDistMeV": 857.3,
+   "imag": 4,
+   "minFreqTHz": -46.84,
+   "supercell": "4x4x4",
+   "supercellDiffers": true,
+   "qMesh": "14x14x14",
+   "relaxedSG": "Im-3m",
+   "inSG": "Im-3m",
+   "volumeChangePct": 59.9,
+   "nRefPhases": 4,
+   "hullConfidence": "medium: MP 4 (full-system 2) + generated 0; MP-hull dist +857 meV/atom",
+   "inputPressureGPa": 104.1,
+   "eHullMPOnlyMeV": 857.3
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 499.8,
+   "imaginaryModes": 0,
+   "hullCompletion": false,
+   "seconds": 9
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 357.5,
+  "status": "disputed",
+  "disputeReason": "2nd model: 857 meV/atom above hull (Stage 1: 500); 2nd model: 4 imaginary phonon branches (Stage 1: 0)",
+  "runtimeS": 460,
+  "wallS": 460
+ },
+ {
+  "name": "Mg simple cubic (made up)",
+  "set": "validation",
+  "expected": "unstable",
+  "mace": {
+   "eHullMeV": 357.2,
+   "imag": 2,
+   "status": "refuted",
+   "hullDistMeV": 357.2,
+   "supercell": "4x4x4",
+   "seconds": 5
+  },
+  "stage1": {
+   "eHullMeV": 357.2,
+   "imaginaryModes": 2,
+   "supercell": "4x4x4",
+   "refSource": "Materials Project OPTIMADE, 1 of 8 structures, MP E_hull<=50 meV"
+  },
+  "orb": {
+   "eHullMeV": 429.9,
+   "hullDistMeV": 429.9,
+   "imag": 2,
+   "minFreqTHz": -5.22,
+   "supercell": "5x5x5",
+   "supercellDiffers": true,
+   "qMesh": "12x12x12",
+   "relaxedSG": "Pm-3m",
+   "inSG": "Pm-3m",
+   "volumeChangePct": 22.2,
+   "nRefPhases": 1,
+   "hullConfidence": "medium: MP 1 (full-system 0) + generated 0; MP-hull dist +430 meV/atom",
+   "inputPressureGPa": 6.2,
+   "eHullMPOnlyMeV": 429.9
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 357.2,
+   "imaginaryModes": 2,
+   "hullCompletion": false,
+   "seconds": 4
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 72.7,
+  "status": "disputed",
+  "disputeReason": "2nd model: 430 meV/atom above hull (Stage 1: 357); 2nd model: 2 imaginary phonon branches (Stage 1: 2)",
+  "runtimeS": 12,
+  "wallS": 12
+ },
+ {
+  "name": "Mg2IrH6 (control)",
+  "set": "validation",
+  "expected": "not made (Mg2IrH5 is)",
+  "mace": {
+   "eHullMeV": 0.0,
+   "imag": 0,
+   "status": "ml_stable",
+   "hullDistMeV": -73.2,
+   "supercell": "3x3x3",
+   "seconds": 21
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 8 phases + 22 generated hypothetical competitors (hull completion)"
+  },
+  "orb": {
+   "eHullMeV": 63.2,
+   "hullDistMeV": 63.2,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "2x2x2",
+   "supercellDiffers": true,
+   "qMesh": "9x9x9",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": 13.3,
+   "nRefPhases": 30,
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 22; MP-hull dist -108, completed +63 meV/atom",
+   "inputPressureGPa": 42.7,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 8
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 63.2,
+  "status": "disputed",
+  "disputeReason": "2nd model: 63 meV/atom above hull (Stage 1: 0)",
+  "runtimeS": 1984,
+  "wallS": 1984
+ },
+ {
+  "name": "SrB3C3 (control)",
+  "set": "validation",
+  "expected": "made at high pressure, metastable",
+  "mace": {
+   "eHullMeV": 393.6,
+   "imag": 0,
+   "status": "refuted",
+   "hullDistMeV": 393.6,
+   "supercell": "2x2x2",
+   "seconds": 75
+  },
+  "stage1": {
+   "eHullMeV": 393.6,
+   "imaginaryModes": 0,
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 7 phases + 7 generated hypothetical competitors (hull completion)"
+  },
+  "orb": {
+   "eHullMeV": 366.8,
+   "hullDistMeV": 366.8,
+   "imag": 0,
+   "minFreqTHz": 0.0,
+   "supercell": "2x2x2",
+   "supercellDiffers": false,
+   "qMesh": "7x7x7",
+   "relaxedSG": "Pm-3n",
+   "inSG": "Pm-3n",
+   "volumeChangePct": 1.1,
+   "nRefPhases": 14,
+   "hullConfidence": "medium: MP 7 (full-system 0) + generated 7; MP-hull dist +349, completed +367 meV/atom",
+   "inputPressureGPa": 5.1,
+   "eHullMPOnlyMeV": 349.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 393.6,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 4
+  },
+  "reproOk": true,
+  "deltaEHullMeV": -26.8,
+  "status": "disputed",
+  "disputeReason": "2nd model: 367 meV/atom above hull (Stage 1: 394)",
+  "runtimeS": 216,
+  "wallS": 216
+ },
+ {
+  "name": "Ca2AuH6 (control)",
+  "set": "validation",
+  "expected": "idea (best hydride pass)",
+  "mace": {
+   "eHullMeV": 10.4,
+   "imag": 0,
+   "status": "ml_stable",
+   "hullDistMeV": 10.4,
+   "supercell": "2x2x2",
+   "seconds": 4
+  },
+  "stage1": {
+   "eHullMeV": 10.4,
+   "imaginaryModes": 0,
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 13 phases + 25 generated hypothetical competitors (hull completion)"
+  },
+  "orb": {
+   "eHullMeV": 207.5,
+   "hullDistMeV": 207.5,
+   "imag": 2,
+   "minFreqTHz": -11.42,
+   "supercell": "3x3x3",
+   "supercellDiffers": true,
+   "qMesh": "9x9x9",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": 12.4,
+   "nRefPhases": 38,
+   "hullConfidence": "medium: MP 13 (full-system 0) + generated 25; MP-hull dist +208, completed +208 meV/atom",
+   "inputPressureGPa": 16.1,
+   "eHullMPOnlyMeV": 207.5
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 10.4,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 3
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 197.1,
+  "status": "disputed",
+  "disputeReason": "2nd model: 208 meV/atom above hull (Stage 1: 10); 2nd model: 2 imaginary phonon branches (Stage 1: 0)",
+  "runtimeS": 410,
+  "wallS": 410
+ },
+ {
+  "name": "CaCuO2",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 1.9,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE",
+   "hullConfidence": "high"
+  },
+  "stage1": {
+   "eHullMeV": 1.9,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE",
+   "hullConfidence": "high"
+  },
+  "orb": {
+   "eHullMeV": 8.0,
+   "hullDistMeV": 8.0,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "4x4x4",
+   "supercellDiffers": true,
+   "qMesh": "9x9x11",
+   "relaxedSG": "P4/mmm",
+   "inSG": "P4/mmm",
+   "volumeChangePct": 13.5,
+   "nRefPhases": 24,
+   "hullConfidence": "high: MP 24 (full-system 10) + generated 0; MP-hull dist +8 meV/atom",
+   "inputPressureGPa": 25.1,
+   "eHullMPOnlyMeV": 8.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 1.9,
+   "imaginaryModes": 0,
+   "hullCompletion": false,
+   "seconds": 6
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 6.1,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 447,
+  "wallS": 447
+ },
+ {
+  "name": "CaFe2As2",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "orb": {
+   "eHullMeV": 0.0,
+   "hullDistMeV": -0.1,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "4x4x3",
+   "supercellDiffers": true,
+   "qMesh": "3x9x18",
+   "relaxedSG": "I4/mmm",
+   "inSG": "I4/mmm",
+   "volumeChangePct": -0.4,
+   "nRefPhases": 26,
+   "hullConfidence": "medium: MP 14 (full-system 2) + generated 12; MP-hull dist -0, completed -0 meV/atom",
+   "inputPressureGPa": 7.1,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 14
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 0.0,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 283,
+  "wallS": 283
+ },
+ {
+  "name": "Ca2AuH6",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 10.4,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "stage1": {
+   "eHullMeV": 10.4,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "orb": {
+   "eHullMeV": 207.5,
+   "hullDistMeV": 207.5,
+   "imag": 2,
+   "minFreqTHz": -11.29,
+   "supercell": "3x3x3",
+   "supercellDiffers": true,
+   "qMesh": "9x9x9",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": 12.3,
+   "nRefPhases": 38,
+   "hullConfidence": "medium: MP 13 (full-system 0) + generated 25; MP-hull dist +208, completed +208 meV/atom",
+   "inputPressureGPa": 20.0,
+   "eHullMPOnlyMeV": 207.5
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 10.4,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 6
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 197.1,
+  "status": "disputed",
+  "disputeReason": "2nd model: 208 meV/atom above hull (Stage 1: 10); 2nd model: 2 imaginary phonon branches (Stage 1: 0)",
+  "runtimeS": 31,
+  "wallS": 31
+ },
+ {
+  "name": "Sr2AuH6",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 43.3,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "stage1": {
+   "eHullMeV": 43.3,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "medium"
+  },
+  "orb": {
+   "eHullMeV": 171.7,
+   "hullDistMeV": 171.7,
+   "imag": 2,
+   "minFreqTHz": -16.39,
+   "supercell": "3x3x3",
+   "supercellDiffers": true,
+   "qMesh": "8x8x8",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": 10.4,
+   "nRefPhases": 29,
+   "hullConfidence": "medium: MP 9 (full-system 0) + generated 20; MP-hull dist +172, completed +172 meV/atom",
+   "inputPressureGPa": 8.8,
+   "eHullMPOnlyMeV": 171.7
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 43.3,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 6
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 128.4,
+  "status": "disputed",
+  "disputeReason": "2nd model: 172 meV/atom above hull (Stage 1: 43); 2nd model: 2 imaginary phonon branches (Stage 1: 0)",
+  "runtimeS": 364,
+  "wallS": 364
+ },
+ {
+  "name": "Mg2CoH6",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "orb": {
+   "eHullMeV": 22.4,
+   "hullDistMeV": 22.4,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "2x2x2",
+   "supercellDiffers": true,
+   "qMesh": "10x10x10",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": -0.8,
+   "nRefPhases": 31,
+   "hullConfidence": "medium: MP 10 (full-system 1) + generated 21; MP-hull dist +22, completed +22 meV/atom",
+   "inputPressureGPa": 3.7,
+   "eHullMPOnlyMeV": 22.4
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 5
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 22.4,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 1562,
+  "wallS": 1562
+ },
+ {
+  "name": "Ca2IrH6",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "orb": {
+   "eHullMeV": 10.4,
+   "hullDistMeV": 10.4,
+   "imag": 0,
+   "minFreqTHz": -0.0,
+   "supercell": "3x3x3",
+   "supercellDiffers": true,
+   "qMesh": "9x9x9",
+   "relaxedSG": "Fm-3m",
+   "inSG": "Fm-3m",
+   "volumeChangePct": 9.5,
+   "nRefPhases": 26,
+   "hullConfidence": "medium: MP 6 (full-system 0) + generated 20; MP-hull dist -195, completed +10 meV/atom",
+   "inputPressureGPa": 11.1,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 2
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 10.4,
+  "status": "ml_verified",
+  "disputeReason": "",
+  "runtimeS": 850,
+  "wallS": 850
+ },
+ {
+  "name": "BaV3Sb5",
+  "set": "ideas",
+  "stage1Recorded": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "stage1": {
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "refSource": "MP OPTIMADE + generated (hull completion)",
+   "hullConfidence": "low"
+  },
+  "orb": {
+   "eHullMeV": 0.0,
+   "hullDistMeV": -32.4,
+   "imag": 1,
+   "minFreqTHz": -0.52,
+   "supercell": "3x3x2",
+   "supercellDiffers": true,
+   "qMesh": "8x8x4",
+   "relaxedSG": "P6/mmm",
+   "inSG": "P6/mmm",
+   "volumeChangePct": -31.0,
+   "nRefPhases": 15,
+   "hullConfidence": "low: MP 14 (full-system 0) + generated 1; MP-hull dist -32, completed -32 meV/atom",
+   "inputPressureGPa": -10.0,
+   "eHullMPOnlyMeV": 0.0
+  },
+  "repro": {
+   "model": "MACE-MP medium-0b3",
+   "eHullMeV": 0.0,
+   "imaginaryModes": 0,
+   "hullCompletion": true,
+   "seconds": 7
+  },
+  "reproOk": true,
+  "deltaEHullMeV": 0.0,
+  "status": "disputed",
+  "disputeReason": "2nd model: 1 imaginary phonon branches (Stage 1: 0)",
+  "runtimeS": 71,
+  "wallS": 71
+ }
+]

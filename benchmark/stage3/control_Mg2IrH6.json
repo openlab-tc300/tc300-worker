@@ -1,0 +1,104 @@
+{
+ "name": "control_Mg2IrH6",
+ "formula": "Mg2H6Ir",
+ "label": "DFT energy at the ML geometry (PBE), no DFT phonons",
+ "eHullMeV": 62.5,
+ "hullDistMeV": 62.5,
+ "status": "dft_refuted",
+ "limitMeV": 50.0,
+ "bandMeV": 5.0,
+ "mlEHullMeV": 47.6,
+ "breaksInto": [
+  "Mg2H5Ir",
+  "Mg3(H6Ir)2",
+  "MgH2"
+ ],
+ "nPhases": 7,
+ "ecutRy": 60.0,
+ "erhoRy": 480.0,
+ "settings": "qe-pbe-sssp1.3e-k020-mv001-nm",
+ "phases": {
+  "mp-101": {
+   "natoms": 1,
+   "ePerAtom": -2473.2775832053862,
+   "minutes": 0.36,
+   "peakMB": 129,
+   "kpoints": 120,
+   "qeVersion": "7.6",
+   "pressureGPa": -1.779,
+   "structureSha256": "54102dc8f30b39f8e0f409efcae1ef1a76f2b9de058d645f71b2bb1f4a09bddf",
+   "formula": "Ir"
+  },
+  "mp-24504": {
+   "natoms": 4,
+   "ePerAtom": -15.880918148930606,
+   "minutes": 0.19,
+   "peakMB": 110,
+   "kpoints": 56,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.025,
+   "structureSha256": "e51c66185323761d21fefeea59334a56346cf1ccc6f2b0a353d4c7e2da849c49",
+   "formula": "H2"
+  },
+  "mp-1056702": {
+   "natoms": 1,
+   "ePerAtom": -457.37085434305266,
+   "minutes": 0.16,
+   "peakMB": 68,
+   "kpoints": 84,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.16,
+   "structureSha256": "60616b9f67a9654db951036eef00623b88d91d2d02bf7f189d9b0530926d7577",
+   "formula": "Mg"
+  },
+  "candidate": {
+   "natoms": 9,
+   "ePerAtom": -387.2652142862236,
+   "minutes": 1.96,
+   "peakMB": 474,
+   "kpoints": 35,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.643,
+   "structureSha256": "72ec6557e511f3b1d273a069eca6290d5926164aac1059abaca0fe0f5f4083ff",
+   "formula": "Mg2H6Ir"
+  },
+  "mp-23710": {
+   "natoms": 6,
+   "ePerAtom": -163.2273996011211,
+   "minutes": 0.69,
+   "peakMB": 136,
+   "kpoints": 60,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.038,
+   "structureSha256": "df94e0c3b8d8927161f7e679b827dab0f09a26b45828b536fccc78b15fcb9e78",
+   "formula": "MgH2"
+  },
+  "gen:mp-642660:Co->Ir;": {
+   "natoms": 16,
+   "ePerAtom": -433.77845897059484,
+   "minutes": 3.28,
+   "peakMB": 948,
+   "kpoints": 30,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.040999999999999995,
+   "structureSha256": "932a049c3d9887b1791e4a1bad318fd83820c08783e7a82d53a77bffcce32d0f",
+   "formula": "Mg2H5Ir"
+  },
+  "gen:mp-643047:Ba->Mg;": {
+   "natoms": 17,
+   "ePerAtom": -383.1564054768762,
+   "minutes": 4.15,
+   "peakMB": 935,
+   "kpoints": 40,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.619,
+   "structureSha256": "ccad2aa6d106c863666b6d37d3b60d22cc1e1eebd9fdf98dc69b6d7ebe674a1f",
+   "formula": "Mg3(H6Ir)2"
+  }
+ },
+ "cifSha256": "bdc0aebf6428e6cbc619a729bc3b4452a45fb86bb7617e178e8eb650b2399740",
+ "coreMinutes": 10.8,
+ "maxPeakMB": 948,
+ "workerVersion": "0.1.0",
+ "runtimeS": 415
+}

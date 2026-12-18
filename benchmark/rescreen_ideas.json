@@ -1,0 +1,1960 @@
+{
+ "gem:BaB6PbC6": {
+  "name": "gem:BaB6PbC6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 757.8,
+   "imag": 0,
+   "hullDistMeV": 757.8,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.662,
+    "eHullMeV": 757.814
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 13 (full-system 0) + generated 0; MP-hull dist +758 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 13 of 118 structures, MP E_hull<=50 meV",
+   "seconds": 38
+  }
+ },
+ "gem:CsGe(BC)6": {
+  "name": "gem:CsGe(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 987.5,
+   "imag": 6,
+   "hullDistMeV": 987.5,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3: 6 imag. (lowest -9.7 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 6,
+    "minFreqTHz": -9.655,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.298,
+    "eHullMeV": 987.516
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -8.83,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 28,
+     "gainMeV": 319.44,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -8.83,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 28,
+     "gainMeV": 319.44,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 0; MP-hull dist +988 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 8 of 129 structures, MP E_hull<=50 meV",
+   "seconds": 391
+  }
+ },
+ "gem:CsK(BC)6": {
+  "name": "gem:CsK(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 861.3,
+   "imag": 3,
+   "hullDistMeV": 861.3,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3: 3 imag. (lowest -8.2 THz); 2 soft-mode attempt(s): turns into another structure (Cm)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -8.245,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.162,
+    "eHullMeV": 861.268
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.04,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Cm",
+     "natoms": 28,
+     "gainMeV": 619.54,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.04,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Cm",
+     "natoms": 56,
+     "gainMeV": 619.28,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 12 (full-system 0) + generated 0; MP-hull dist +861 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 12 of 143 structures, MP E_hull<=50 meV",
+   "seconds": 396
+  }
+ },
+ "gem:KRb(BC)6": {
+  "name": "gem:KRb(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 702.5,
+   "imag": 2,
+   "hullDistMeV": 702.5,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3: 2 imag. (lowest -4.9 THz); 2 soft-mode attempt(s): turns into another structure (Pmc2_1)",
+   "parent": {
+    "imaginaryModes": 2,
+    "minFreqTHz": -4.932,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.327,
+    "eHullMeV": 702.473
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -3.35,
+     "dim": [
+      2,
+      1,
+      1
+     ],
+     "spaceGroup": "Pmc2_1",
+     "natoms": 28,
+     "gainMeV": 363.12,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -3.35,
+     "dim": [
+      2,
+      1,
+      1
+     ],
+     "spaceGroup": "Pmc2_1",
+     "natoms": 28,
+     "gainMeV": 363.12,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 11 (full-system 0) + generated 0; MP-hull dist +702 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 11 of 151 structures, MP E_hull<=50 meV",
+   "seconds": 216
+  }
+ },
+ "gem:SrSn(BC)6": {
+  "name": "gem:SrSn(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 642.0,
+   "imag": 0,
+   "hullDistMeV": 642.0,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.801,
+    "eHullMeV": 642.039
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 14 (full-system 0) + generated 0; MP-hull dist +642 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 14 of 127 structures, MP E_hull<=50 meV",
+   "seconds": 43
+  }
+ },
+ "sub:Ba(BC)3": {
+  "name": "sub:Ba(BC)3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 579.8,
+   "imag": 0,
+   "hullDistMeV": 579.8,
+   "spaceGroup": "Pm-3n",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3n",
+    "ePerAtom": -6.756,
+    "eHullMeV": 579.783
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 7 (full-system 0) + generated 7; MP-hull dist +580, completed +580 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 7 phases + 7 generated hypothetical competitors (hull completion)",
+   "seconds": 58
+  }
+ },
+ "sub:BaB2": {
+  "name": "sub:BaB2",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 729.7,
+   "imag": 2,
+   "hullDistMeV": 729.7,
+   "spaceGroup": "P6/mmm",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent P6/mmm: 2 imag. (lowest -7.5 THz); 2 soft-mode attempt(s): no stable lower distortion",
+   "parent": {
+    "imaginaryModes": 2,
+    "minFreqTHz": -7.513,
+    "spaceGroup": "P6/mmm",
+    "ePerAtom": -4.683,
+    "eHullMeV": 729.671
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.51,
+     "dim": [
+      1,
+      1,
+      2
+     ],
+     "spaceGroup": "Cccm",
+     "natoms": 6,
+     "gainMeV": 16.3,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 2,
+     "minFreqTHz": -7.72
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.0,
+      0.0,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.51,
+     "dim": [
+      1,
+      1,
+      2
+     ],
+     "spaceGroup": "Cccm",
+     "natoms": 6,
+     "gainMeV": 16.3,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 2,
+     "minFreqTHz": -7.65
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 3 (full-system 1) + generated 0; MP-hull dist +730 meV/atom",
+   "supercell": "4x4x3",
+   "refSource": "Materials Project OPTIMADE, 3 of 24 structures, MP E_hull<=50 meV",
+   "seconds": 15
+  }
+ },
+ "sub:Cs(BC)3": {
+  "name": "sub:Cs(BC)3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 1082.1,
+   "imag": 4,
+   "hullDistMeV": 1082.1,
+   "spaceGroup": "Pm-3n",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3n: 4 imag. (lowest -5.0 THz); 2 soft-mode attempt(s): turns into another structure (Pmc2_1)",
+   "parent": {
+    "imaginaryModes": 4,
+    "minFreqTHz": -5.045,
+    "spaceGroup": "Pm-3n",
+    "ePerAtom": -5.922,
+    "eHullMeV": 1082.139
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -4.14,
+     "dim": [
+      2,
+      1,
+      1
+     ],
+     "spaceGroup": "Pmc2_1",
+     "natoms": 28,
+     "gainMeV": 726.91,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -4.14,
+     "dim": [
+      2,
+      1,
+      1
+     ],
+     "spaceGroup": "Pmc2_1",
+     "natoms": 28,
+     "gainMeV": 726.91,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 6 (full-system 0) + generated 4; MP-hull dist +1082, completed +1082 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 6 phases + 4 generated hypothetical competitors (hull completion)",
+   "seconds": 192
+  }
+ },
+ "sub:CsSr(BC)6": {
+  "name": "sub:CsSr(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 814.2,
+   "imag": 1,
+   "hullDistMeV": 814.2,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3: 1 imag. (lowest -2.3 THz); 2 soft-mode attempt(s): turns into another structure (Cmm2)",
+   "parent": {
+    "imaginaryModes": 1,
+    "minFreqTHz": -2.303,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.43,
+    "eHullMeV": 814.196
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -2.3,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Cmm2",
+     "natoms": 28,
+     "gainMeV": 330.05,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -2.3,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Cmm2",
+     "natoms": 28,
+     "gainMeV": 330.05,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 9 (full-system 0) + generated 0; MP-hull dist +814 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 9 of 124 structures, MP E_hull<=50 meV",
+   "seconds": 43
+  }
+ },
+ "sub:K(BC)3": {
+  "name": "sub:K(BC)3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 601.7,
+   "imag": 0,
+   "hullDistMeV": 601.7,
+   "spaceGroup": "Pm-3n",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3n",
+    "ePerAtom": -6.436,
+    "eHullMeV": 601.724
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 7 (full-system 0) + generated 9; MP-hull dist +602, completed +602 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 7 phases + 9 generated hypothetical competitors (hull completion)",
+   "seconds": 95
+  }
+ },
+ "sub:KBa(BC)6": {
+  "name": "sub:KBa(BC)6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 669.6,
+   "imag": 0,
+   "hullDistMeV": 669.6,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.587,
+    "eHullMeV": 669.604
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 10 (full-system 0) + generated 0; MP-hull dist +670 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 10 of 141 structures, MP E_hull<=50 meV",
+   "seconds": 8
+  }
+ },
+ "sub:LiB2": {
+  "name": "sub:LiB2",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 245.8,
+   "imag": 1,
+   "hullDistMeV": 245.8,
+   "spaceGroup": "P6/mmm",
+   "pStable": 0.0,
+   "pMetastable": 0.005,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent P6/mmm: 1 imag. (lowest -1.1 THz); 0 soft-mode attempt(s): no imaginary mode with a supercell <= 96 atoms",
+   "parent": {
+    "imaginaryModes": 1,
+    "minFreqTHz": -1.061,
+    "spaceGroup": "P6/mmm",
+    "ePerAtom": -5.06,
+    "eHullMeV": 245.824
+   },
+   "softModeAttempts": [],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 4 (full-system 2) + generated 0; MP-hull dist +246 meV/atom",
+   "supercell": "4x4x3",
+   "refSource": "Materials Project OPTIMADE, 4 of 38 structures, MP E_hull<=50 meV",
+   "seconds": 4
+  }
+ },
+ "sub:NaB2": {
+  "name": "sub:NaB2",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 355.5,
+   "imag": 2,
+   "hullDistMeV": 355.5,
+   "spaceGroup": "P6/mmm",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent P6/mmm: 2 imag. (lowest -4.7 THz); 2 soft-mode attempt(s): no stable lower distortion",
+   "parent": {
+    "imaginaryModes": 2,
+    "minFreqTHz": -4.665,
+    "spaceGroup": "P6/mmm",
+    "ePerAtom": -4.577,
+    "eHullMeV": 355.495
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.0,
+      0.0,
+      0.4286
+     ],
+     "band": 0,
+     "parentFreqTHz": -4.66,
+     "dim": [
+      1,
+      1,
+      7
+     ],
+     "spaceGroup": "Cmmm",
+     "natoms": 3,
+     "gainMeV": 10.24,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 1,
+     "minFreqTHz": -4.84
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.0,
+      0.0,
+      0.4286
+     ],
+     "band": 0,
+     "parentFreqTHz": -4.66,
+     "dim": [
+      1,
+      1,
+      7
+     ],
+     "spaceGroup": "C222",
+     "natoms": 21,
+     "gainMeV": 10.26,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 12,
+     "minFreqTHz": -6.03
+    }
+   ],
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 4 (full-system 2) + generated 0; MP-hull dist +355 meV/atom",
+   "supercell": "4x4x3",
+   "refSource": "Materials Project OPTIMADE, 4 of 32 structures, MP E_hull<=50 meV",
+   "seconds": 26
+  }
+ },
+ "sub:RbB6PbC6": {
+  "name": "sub:RbB6PbC6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 823.1,
+   "imag": 0,
+   "hullDistMeV": 823.1,
+   "spaceGroup": "Pm-3",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Pm-3",
+    "ePerAtom": -6.407,
+    "eHullMeV": 823.055
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "medium: MP 9 (full-system 0) + generated 0; MP-hull dist +823 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "Materials Project OPTIMADE, 9 of 123 structures, MP E_hull<=50 meV",
+   "seconds": 27
+  }
+ },
+ "gem:NdFeAsO": {
+  "name": "gem:NdFeAsO",
+  "stage1": {
+   "skipped": "iron oxypnictide/oxychalcogenide: the reference DFT (GGA+U) wrongly calls this family unstable",
+   "seconds": 1
+  }
+ },
+ "gem:Sr4Ni3O10": {
+  "name": "gem:Sr4Ni3O10",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 23.7,
+   "imag": 0,
+   "hullDistMeV": 23.7,
+   "spaceGroup": "I4/mmm",
+   "pStable": 0.791,
+   "pMetastable": 0.996,
+   "status": "ml_stable",
+   "statusV3": "ml_stable",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "I4/mmm",
+    "ePerAtom": -5.402,
+    "eHullMeV": 23.655
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {},
+   "hullConfidence": "high: MP 14 (full-system 3) + generated 0; MP-hull dist +24 meV/atom",
+   "supercell": "2x2x1",
+   "refSource": "Materials Project OPTIMADE, 14 of 101 structures, MP E_hull<=50 meV; MP2020 corr.",
+   "seconds": 30
+  },
+  "stage2": {
+   "model": "MACE-MPA-0 medium-mpa-0",
+   "eHullMeV": 38.0,
+   "imag": 4,
+   "pStable": 0.568,
+   "status": "disputed",
+   "softMode": "parent I4/mmm: 4 imag. (lowest -5.4 THz); 2 soft-mode attempt(s): no stable lower distortion",
+   "minFreqTHz": -5.44,
+   "seconds": 59
+  }
+ },
+ "gem:Ba2H6Au": {
+  "name": "gem:Ba2H6Au",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 103.9,
+   "imag": 0,
+   "hullDistMeV": 103.9,
+   "spaceGroup": "Cm",
+   "pStable": 0.033,
+   "pMetastable": 0.033,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Fm-3m: 2 imag. (lowest -14.7 THz) -> child Cm, 16.3 meV/atom lower, 0 imag.",
+   "parent": {
+    "imaginaryModes": 2,
+    "minFreqTHz": -14.701,
+    "spaceGroup": "Fm-3m",
+    "ePerAtom": -3.286,
+    "eHullMeV": 120.262
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -14.7,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Pmn2_1",
+     "natoms": 18,
+     "gainMeV": 16.29,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 0,
+     "minFreqTHz": -0.0
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -14.7,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "Cm",
+     "natoms": 36,
+     "gainMeV": 16.33,
+     "converged": true,
+     "distortionOfParent": true,
+     "imaginaryModes": 0,
+     "minFreqTHz": -0.0
+    }
+   ],
+   "childCif": "# generated using pymatgen\ndata_Ba2H6Au\n_symmetry_space_group_name_H-M   'P 1'\n_cell_length_a   5.90640373\n_cell_length_b   9.81449442\n_cell_length_c   9.81449442\n_cell_angle_alpha   105.98515030\n_cell_angle_beta   89.92280129\n_cell_angle_gamma   89.92280129\n_symmetry_Int_Tables_number   1\n_chemical_formula_structural   Ba2H6Au\n_chemical_formula_sum   'Ba8 H24 Au4'\n_cell_volume   546.93007225\n_cell_formula_units_Z   4\nloop_\n _symmetry_equiv_pos_site_id\n _symmetry_equiv_pos_as_xyz\n  1  'x, y, z'\nloop_\n _atom_site_type_symbol\n _atom_site_label\n _atom_site_symmetry_multiplicity\n _atom_site_fract_x\n _atom_site_fract_y\n _atom_site_fract_z\n _atom_site_occupancy\n  Au  Au0  1  0.03824347  0.01045860  0.01045860  1\n  Au  Au1  1  0.47233439  0.51309698  0.01448404  1\n  Au  Au2  1  0.47233439  0.01448404  0.51309698  1\n  Au  Au3  1  0.97658503  0.48320828  0.48320828  1\n  Ba  Ba4  1  0.49161055  0.63442562  0.38454507  1\n  Ba  Ba5  1  0.98769377  0.11638522  0.37591844  1\n  Ba  Ba6  1  0.99117491  0.62741934  0.86847845  1\n  Ba  Ba7  1  0.52156218  0.12583855  0.87595440  1\n  Ba  Ba8  1  0.52156218  0.87595440  0.12583855  1\n  Ba  Ba9  1  0.98769377  0.37591844  0.11638522  1\n  Ba  Ba10  1  0.99117491  0.86847845  0.62741934  1\n  Ba  Ba11  1  0.49161055  0.38454507  0.63442562  1\n  H  H12  1  0.28494103  0.89487363  0.39332351  1\n  H  H13  1  0.73407864  0.37277418  0.37277418  1\n  H  H14  1  0.71095717  0.85189334  0.85189334  1\n  H  H15  1  0.28494103  0.39332351  0.89487363  1\n  H  H16  1  0.79431146  0.84949951  0.35568408  1\n  H  H17  1  0.20866730  0.38808298  0.38808298  1\n  H  H18  1  0.22687864  0.89269459  0.89269459  1\n  H  H19  1  0.79431146  0.35568408  0.84949951  1\n  H  H20  1  0.01778401  0.88989684  0.11210663  1\n  H  H21  1  0.48871175  0.39397222  0.11733981  1\n  H  H22  1  0.49073600  0.89456403  0.61540287  1\n  H  H23  1  0.99344467  0.38215256  0.60326489  1\n  H  H24  1  0.99344467  0.60326489  0.38215256  1\n  H  H25  1  0.48871175  0.11733981  0.39397222  1\n  H  H26  1  0.49073600  0.61540287  0.89456403  1\n  H  H27  1  0.01778401  0.11210663  0.88989684  1\n  H  H28  1  0.71154040  0.60743656  0.10784530  1\n  H  H29  1  0.26289420  0.12787127  0.12787127  1\n  H  H30  1  0.28621233  0.64981536  0.64981536  1\n  H  H31  1  0.71154040  0.10784530  0.60743656  1\n  H  H32  1  0.24138512  0.63005033  0.12923349  1\n  H  H33  1  0.79662936  0.10744314  0.10744314  1\n  H  H34  1  0.78417686  0.60258435  0.60258435  1\n  H  H35  1  0.24138512  0.12923349  0.63005033  1\n",
+   "thermo": {
+    "eHullZpeMeV": 115.1,
+    "hullDistZpeMeV": 115.1,
+    "decompZpe": [
+     "BaAu2",
+     "BaH2",
+     "H2"
+    ],
+    "eHull300KMeV": 166.6,
+    "hullDist300KMeV": 166.6,
+    "decomp300K": [
+     "BaAu2",
+     "BaH2",
+     "H2"
+    ],
+    "nPhononCompetitors": 12,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 95.3,
+    "fvib300CandMeVPerAtom": 57.8,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 20; MP-hull dist +67, completed +120 meV/atom",
+   "supercell": "2x1x1",
+   "refSource": "MP OPTIMADE 8 phases + 20 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 91
+  }
+ },
+ "sub:CsGaH3": {
+  "name": "sub:CsGaH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 276.8,
+   "imag": 3,
+   "hullDistMeV": 276.8,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -33.7 THz); 2 soft-mode attempt(s): turns into another structure (Pm)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -33.651,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -2.743,
+    "eHullMeV": 276.76
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -23.03,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "Pm",
+     "natoms": 5,
+     "gainMeV": 109.93,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -23.03,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 5,
+     "gainMeV": 110.36,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 236.2,
+    "hullDistZpeMeV": 236.2,
+    "decompZpe": [
+     "CsGaH2",
+     "CsGaH4"
+    ],
+    "eHull300KMeV": 251.1,
+    "hullDist300KMeV": 251.1,
+    "decomp300K": [
+     "CsGaH2",
+     "H2"
+    ],
+    "nPhononCompetitors": 8,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 65.0,
+    "fvib300CandMeVPerAtom": 31.4,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 8 (full-system 1) + generated 16; MP-hull dist +266, completed +277 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 8 phases + 16 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 18
+  }
+ },
+ "sub:CsPH3": {
+  "name": "sub:CsPH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 323.3,
+   "imag": 3,
+   "hullDistMeV": 323.3,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -43.7 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -43.746,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -3.043,
+    "eHullMeV": 323.349
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -43.59,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 322.85,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -43.59,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 286.63,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 412.6,
+    "hullDistZpeMeV": 412.6,
+    "decompZpe": [
+     "Cs2P3",
+     "CsH",
+     "H2"
+    ],
+    "eHull300KMeV": 508.3,
+    "hullDist300KMeV": 508.3,
+    "decomp300K": [
+     "Cs2P3",
+     "CsH",
+     "H2"
+    ],
+    "nPhononCompetitors": 6,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 81.3,
+    "fvib300CandMeVPerAtom": 55.2,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 1; MP-hull dist +323, completed +323 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 8 phases + 1 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 62
+  }
+ },
+ "sub:KInH3": {
+  "name": "sub:KInH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 103.0,
+   "imag": 1,
+   "hullDistMeV": 103.0,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.035,
+   "pMetastable": 0.035,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 1 imag. (lowest -12.5 THz); 0 soft-mode attempt(s): no imaginary mode with a supercell <= 96 atoms",
+   "parent": {
+    "imaginaryModes": 1,
+    "minFreqTHz": -12.525,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -2.751,
+    "eHullMeV": 102.961
+   },
+   "softModeAttempts": [],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 123.2,
+    "hullDistZpeMeV": 123.2,
+    "decompZpe": [
+     "H2",
+     "KH",
+     "KIn4"
+    ],
+    "eHull300KMeV": 192.9,
+    "hullDist300KMeV": 192.9,
+    "decomp300K": [
+     "H2",
+     "K8In11",
+     "KH"
+    ],
+    "nPhononCompetitors": 6,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 68.9,
+    "fvib300CandMeVPerAtom": 29.1,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 6 (full-system 0) + generated 12; MP-hull dist +56, completed +103 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 6 phases + 12 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 4
+  }
+ },
+ "sub:KSbH3": {
+  "name": "sub:KSbH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 236.7,
+   "imag": 3,
+   "hullDistMeV": 236.7,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.001,
+   "pMetastable": 0.001,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -23.0 THz); 2 soft-mode attempt(s): turns into another structure (Cm)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -23.023,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -2.906,
+    "eHullMeV": 236.747
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -17.62,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "Cm",
+     "natoms": 5,
+     "gainMeV": 14.66,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -17.62,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 5,
+     "gainMeV": 14.53,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 305.7,
+    "hullDistZpeMeV": 305.7,
+    "decompZpe": [
+     "H2",
+     "KSb"
+    ],
+    "eHull300KMeV": 397.2,
+    "hullDist300KMeV": 397.2,
+    "decomp300K": [
+     "H2",
+     "KSb"
+    ],
+    "nPhononCompetitors": 7,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 48.6,
+    "fvib300CandMeVPerAtom": 7.6,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 0; MP-hull dist +237 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "Materials Project OPTIMADE, 8 of 61 structures, MP E_hull<=50 meV; MP2020 corr.",
+   "seconds": 21
+  }
+ },
+ "sub:Li2H6Rh": {
+  "name": "sub:Li2H6Rh",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 178.0,
+   "imag": 10,
+   "hullDistMeV": 178.0,
+   "spaceGroup": "Fm-3m",
+   "pStable": 0.002,
+   "pMetastable": 0.002,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Fm-3m: 10 imag. (lowest -16.2 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 10,
+    "minFreqTHz": -16.192,
+    "spaceGroup": "Fm-3m",
+    "ePerAtom": -3.58,
+    "eHullMeV": 177.96
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -16.19,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 36,
+     "gainMeV": 165.67,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -16.19,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 36,
+     "gainMeV": 183.1,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 169.9,
+    "hullDistZpeMeV": 169.9,
+    "decompZpe": [
+     "H2",
+     "Li3H6Rh",
+     "Rh"
+    ],
+    "eHull300KMeV": 196.2,
+    "hullDist300KMeV": 196.2,
+    "decomp300K": [
+     "H2",
+     "Li3H6Rh",
+     "Rh"
+    ],
+    "nPhononCompetitors": 13,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 82.1,
+    "fvib300CandMeVPerAtom": 57.2,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 10 (full-system 2) + generated 18; MP-hull dist +178, completed +178 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 10 phases + 18 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 148
+  }
+ },
+ "sub:LiAlH3": {
+  "name": "sub:LiAlH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 293.2,
+   "imag": 6,
+   "hullDistMeV": 293.2,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 6 imag. (lowest -15.5 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 6,
+    "minFreqTHz": -15.45,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -3.05,
+    "eHullMeV": 293.156
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -15.45,
+     "dim": [
+      2,
+      2,
+      2
+     ],
+     "spaceGroup": "P1",
+     "natoms": 20,
+     "gainMeV": 186.83,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -15.45,
+     "dim": [
+      2,
+      2,
+      2
+     ],
+     "spaceGroup": "P1",
+     "natoms": 40,
+     "gainMeV": 140.24,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 238.5,
+    "hullDistZpeMeV": 238.5,
+    "decompZpe": [
+     "Al",
+     "H2",
+     "Li3AlH6"
+    ],
+    "eHull300KMeV": 298.9,
+    "hullDist300KMeV": 298.9,
+    "decomp300K": [
+     "Al",
+     "H2",
+     "LiH"
+    ],
+    "nPhononCompetitors": 11,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 66.6,
+    "fvib300CandMeVPerAtom": 54.2,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 13 (full-system 2) + generated 6; MP-hull dist +293, completed +293 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 13 phases + 6 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 119
+  }
+ },
+ "sub:LiPH3": {
+  "name": "sub:LiPH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 358.7,
+   "imag": 9,
+   "hullDistMeV": 358.7,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 9 imag. (lowest -26.2 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 9,
+    "minFreqTHz": -26.151,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -3.243,
+    "eHullMeV": 358.692
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -26.15,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 20,
+     "gainMeV": 377.06,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -26.15,
+     "dim": [
+      2,
+      2,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 20,
+     "gainMeV": 355.23,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 406.0,
+    "hullDistZpeMeV": 406.0,
+    "decompZpe": [
+     "H2",
+     "LiP"
+    ],
+    "eHull300KMeV": 499.8,
+    "hullDist300KMeV": 499.8,
+    "decomp300K": [
+     "H2",
+     "LiP"
+    ],
+    "nPhononCompetitors": 7,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 46.1,
+    "fvib300CandMeVPerAtom": 30.4,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 9 (full-system 0) + generated 1; MP-hull dist +359, completed +359 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 9 phases + 1 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 248
+  }
+ },
+ "sub:Na2H6Au": {
+  "name": "sub:Na2H6Au",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 75.0,
+   "imag": 0,
+   "hullDistMeV": 75.0,
+   "spaceGroup": "Fm-3m",
+   "pStable": 0.15,
+   "pMetastable": 0.15,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Fm-3m",
+    "ePerAtom": -2.89,
+    "eHullMeV": 74.954
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 161.2,
+    "hullDistZpeMeV": 161.2,
+    "decompZpe": [
+     "H2",
+     "NaAu2",
+     "NaH"
+    ],
+    "eHull300KMeV": 236.7,
+    "hullDist300KMeV": 236.7,
+    "decomp300K": [
+     "H2",
+     "NaAu2",
+     "NaH"
+    ],
+    "nPhononCompetitors": 6,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 110.1,
+    "fvib300CandMeVPerAtom": 82.1,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 7 (full-system 0) + generated 23; MP-hull dist +58, completed +75 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 7 phases + 23 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 4
+  }
+ },
+ "sub:NaAsH3": {
+  "name": "sub:NaAsH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 256.5,
+   "imag": 5,
+   "hullDistMeV": 256.5,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.0,
+   "pMetastable": 0.0,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 5 imag. (lowest -21.0 THz); 2 soft-mode attempt(s): turns into another structure (Pm)",
+   "parent": {
+    "imaginaryModes": 5,
+    "minFreqTHz": -20.954,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -3.017,
+    "eHullMeV": 256.525
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -20.95,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "Pm",
+     "natoms": 5,
+     "gainMeV": 66.13,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -20.95,
+     "dim": [
+      1,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 5,
+     "gainMeV": 65.85,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 326.5,
+    "hullDistZpeMeV": 326.5,
+    "decompZpe": [
+     "H2",
+     "NaAs"
+    ],
+    "eHull300KMeV": 412.2,
+    "hullDist300KMeV": 412.2,
+    "decomp300K": [
+     "H2",
+     "NaAs"
+    ],
+    "nPhononCompetitors": 6,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 52.5,
+    "fvib300CandMeVPerAtom": 14.9,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 7 (full-system 0) + generated 0; MP-hull dist +257 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "Materials Project OPTIMADE, 7 of 48 structures, MP E_hull<=50 meV; MP2020 corr.",
+   "seconds": 25
+  }
+ },
+ "sub:NaGaH3": {
+  "name": "sub:NaGaH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 182.0,
+   "imag": 3,
+   "hullDistMeV": 182.0,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.002,
+   "pMetastable": 0.002,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -7.2 THz); 2 soft-mode attempt(s): turns into another structure (Ima2)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -7.221,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -2.831,
+    "eHullMeV": 181.997
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      -0.5,
+      -0.5,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.22,
+     "dim": [
+      2,
+      2,
+      2
+     ],
+     "spaceGroup": "Ima2",
+     "natoms": 10,
+     "gainMeV": 21.4,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      -0.5,
+      -0.5,
+      -0.5
+     ],
+     "band": 0,
+     "parentFreqTHz": -7.22,
+     "dim": [
+      2,
+      2,
+      2
+     ],
+     "spaceGroup": "Ima2",
+     "natoms": 10,
+     "gainMeV": 21.4,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 150.1,
+    "hullDistZpeMeV": 150.1,
+    "decompZpe": [
+     "H2",
+     "NaGa4",
+     "NaH"
+    ],
+    "eHull300KMeV": 215.2,
+    "hullDist300KMeV": 215.2,
+    "decomp300K": [
+     "H2",
+     "NaGa4",
+     "NaH"
+    ],
+    "nPhononCompetitors": 7,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 77.6,
+    "fvib300CandMeVPerAtom": 43.5,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 6 (full-system 1) + generated 14; MP-hull dist +182, completed +182 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 6 phases + 14 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 38
+  }
+ },
+ "sub:Rb2CuH6": {
+  "name": "sub:Rb2CuH6",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 88.2,
+   "imag": 0,
+   "hullDistMeV": 88.2,
+   "spaceGroup": "Fm-3m",
+   "pStable": 0.074,
+   "pMetastable": 0.074,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "",
+   "parent": {
+    "imaginaryModes": 0,
+    "minFreqTHz": -0.0,
+    "spaceGroup": "Fm-3m",
+    "ePerAtom": -2.827,
+    "eHullMeV": 88.24
+   },
+   "softModeAttempts": null,
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 176.2,
+    "hullDistZpeMeV": 176.2,
+    "decompZpe": [
+     "Cu",
+     "H2",
+     "RbH"
+    ],
+    "eHull300KMeV": 241.5,
+    "hullDist300KMeV": 241.5,
+    "decomp300K": [
+     "Cu",
+     "H2",
+     "RbH"
+    ],
+    "nPhononCompetitors": 3,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 95.2,
+    "fvib300CandMeVPerAtom": 57.4,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 5 (full-system 0) + generated 28; MP-hull dist +88, completed +88 meV/atom",
+   "supercell": "2x2x2",
+   "refSource": "MP OPTIMADE 5 phases + 28 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 7
+  }
+ },
+ "sub:RbAlH3": {
+  "name": "sub:RbAlH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 209.6,
+   "imag": 3,
+   "hullDistMeV": 209.6,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.001,
+   "pMetastable": 0.001,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -24.8 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -24.776,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -2.948,
+    "eHullMeV": 209.647
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -17.45,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 73.31,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -17.45,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 141.84,
+     "converged": false,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 171.8,
+    "hullDistZpeMeV": 171.8,
+    "decompZpe": [
+     "Al",
+     "Rb3AlH6",
+     "RbAlH4"
+    ],
+    "eHull300KMeV": 184.2,
+    "hullDist300KMeV": 184.2,
+    "decomp300K": [
+     "Al",
+     "Rb3AlH6",
+     "RbAlH4"
+    ],
+    "nPhononCompetitors": 8,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 70.9,
+    "fvib300CandMeVPerAtom": 43.7,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 6 (full-system 1) + generated 18; MP-hull dist +208, completed +210 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 6 phases + 18 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 196
+  }
+ },
+ "sub:RbAsH3": {
+  "name": "sub:RbAsH3",
+  "stage1": {
+   "model": "Orb v3 orb-v3-conservative-inf-mpa",
+   "eHullMeV": 204.0,
+   "imag": 3,
+   "hullDistMeV": 204.0,
+   "spaceGroup": "Pm-3m",
+   "pStable": 0.001,
+   "pMetastable": 0.001,
+   "status": "refuted",
+   "statusV3": "refuted",
+   "softMode": "parent Pm-3m: 3 imag. (lowest -28.8 THz); 2 soft-mode attempt(s): turns into another structure (P1)",
+   "parent": {
+    "imaginaryModes": 3,
+    "minFreqTHz": -28.789,
+    "spaceGroup": "Pm-3m",
+    "ePerAtom": -3.016,
+    "eHullMeV": 204.018
+   },
+   "softModeAttempts": [
+    {
+     "attempt": 1,
+     "sign": 1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -27.99,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 103.17,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    },
+    {
+     "attempt": 2,
+     "sign": -1,
+     "q": [
+      0.4286,
+      0.0,
+      0.0
+     ],
+     "band": 0,
+     "parentFreqTHz": -27.99,
+     "dim": [
+      7,
+      1,
+      1
+     ],
+     "spaceGroup": "P1",
+     "natoms": 35,
+     "gainMeV": 103.18,
+     "converged": true,
+     "distortionOfParent": false,
+     "result": "turned into a different structure type (not adopted: the parent is not a new compound)"
+    }
+   ],
+   "childCif": null,
+   "thermo": {
+    "eHullZpeMeV": 288.3,
+    "hullDistZpeMeV": 288.3,
+    "decompZpe": [
+     "H2",
+     "RbAs"
+    ],
+    "eHull300KMeV": 389.5,
+    "hullDist300KMeV": 389.5,
+    "decomp300K": [
+     "H2",
+     "RbAs"
+    ],
+    "nPhononCompetitors": 7,
+    "noPhonons": [],
+    "zpeCandMeVPerAtom": 66.8,
+    "fvib300CandMeVPerAtom": 35.1,
+    "muH2_300K_offset_eV": -0.0492,
+    "note": "harmonic, ML phonons; phases within 30 meV/atom of the static hull; H2 gas from NIST-JANAF"
+   },
+   "hullConfidence": "medium: MP 8 (full-system 0) + generated 1; MP-hull dist +204, completed +204 meV/atom",
+   "supercell": "3x3x3",
+   "refSource": "MP OPTIMADE 8 phases + 1 generated hypothetical competitors (hull completion); MP2020 corr.",
+   "seconds": 45
+  }
+ }
+}

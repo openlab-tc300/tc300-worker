@@ -1,0 +1,115 @@
+{
+ "name": "sub_Ca2H6Ir",
+ "formula": "Ca2H6Ir",
+ "label": "DFT energy at the ML geometry (PBE), no DFT phonons",
+ "eHullMeV": 6.4,
+ "hullDistMeV": 6.4,
+ "status": "dft_supported",
+ "limitMeV": 50.0,
+ "bandMeV": 5.0,
+ "mlEHullMeV": 10.4,
+ "breaksInto": [
+  "Ca2H5Ir",
+  "Ca3(H6Ir)2",
+  "CaH2"
+ ],
+ "nPhases": 8,
+ "ecutRy": 60.0,
+ "erhoRy": 480.0,
+ "settings": "qe-pbe-sssp1.3e-k020-mv001-nm",
+ "phases": {
+  "mp-24504": {
+   "natoms": 4,
+   "ePerAtom": -15.880918148930606,
+   "minutes": 0.19,
+   "peakMB": 110,
+   "kpoints": 56,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.025,
+   "structureSha256": "e51c66185323761d21fefeea59334a56346cf1ccc6f2b0a353d4c7e2da849c49",
+   "formula": "H2"
+  },
+  "mp-101": {
+   "natoms": 1,
+   "ePerAtom": -2473.2775832053862,
+   "minutes": 0.36,
+   "peakMB": 129,
+   "kpoints": 120,
+   "qeVersion": "7.6",
+   "pressureGPa": -1.779,
+   "structureSha256": "54102dc8f30b39f8e0f409efcae1ef1a76f2b9de058d645f71b2bb1f4a09bddf",
+   "formula": "Ir"
+  },
+  "mp-45": {
+   "natoms": 1,
+   "ePerAtom": -1019.4098499545678,
+   "minutes": 0.38,
+   "peakMB": 250,
+   "kpoints": 47,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.025,
+   "structureSha256": "b133ae561fc612e09ad2d0296f902eae80047221b0426fbba6362ec6d6b36a7a",
+   "formula": "Ca"
+  },
+  "candidate": {
+   "natoms": 9,
+   "ePerAtom": -512.5008335145908,
+   "minutes": 2.45,
+   "peakMB": 615,
+   "kpoints": 29,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.268,
+   "structureSha256": "2130a7d9bf63504454aa270fe6e8728aa0d57078cf7e526822828dc5f0af0150",
+   "formula": "Ca2H6Ir"
+  },
+  "mp-23713": {
+   "natoms": 12,
+   "ePerAtom": -350.94934270786507,
+   "minutes": 16.94,
+   "peakMB": 869,
+   "kpoints": 60,
+   "qeVersion": "7.6",
+   "pressureGPa": -0.031,
+   "structureSha256": "fdebc9da69aab6b895257cf6fda985e26a29301615dc086e726f897aa28dd8d2",
+   "formula": "CaH2"
+  },
+  "gen:mp-643047:Ba->Ca;": {
+   "natoms": 17,
+   "ePerAtom": -482.62949876997044,
+   "minutes": 20.69,
+   "peakMB": 1226,
+   "kpoints": 35,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.028999999999999998,
+   "structureSha256": "dbfc8e9d54e1eb2f00d33c7f6afb4ee30be7c07747dbb9840ff0b86d1faef9a9",
+   "formula": "Ca3(H6Ir)2"
+  },
+  "gen:mp-642660:Co->Ir;Mg->Ca;": {
+   "natoms": 16,
+   "ePerAtom": -574.5437529099268,
+   "minutes": 21.63,
+   "peakMB": 1328,
+   "kpoints": 30,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.25,
+   "structureSha256": "f07a853925b3bb9674aa7920c497ec903078e2b652ebab01118c6d6a0b3e7c7f",
+   "formula": "Ca2H5Ir"
+  },
+  "gen:mp-35152:Rh->Ir;Sr->Ca;": {
+   "natoms": 8,
+   "ePerAtom": -574.5443297828116,
+   "minutes": 8.6,
+   "peakMB": 894,
+   "kpoints": 165,
+   "qeVersion": "7.6",
+   "pressureGPa": 0.22000000000000003,
+   "structureSha256": "bcb9102edfa5081a09dba35d5396723c59697be611c665e9485767fbe6252ffb",
+   "formula": "Ca2H5Ir"
+  }
+ },
+ "cifSha256": "803591e2524c7d06c1a5a61f9693e3a5c17d0291465cb3e5a6d373b424489dd5",
+ "coreMinutes": 71.2,
+ "maxPeakMB": 1328,
+ "workerVersion": "0.1.0",
+ "runtimeS": 2168
+}

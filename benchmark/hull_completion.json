@@ -1,0 +1,734 @@
+{
+ "control_Mg2IrH6": {
+  "stem": "control_Mg2IrH6",
+  "formula": "Mg2H6Ir",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": -264.5,
+  "eHullCompletedMeV": 0.0,
+  "distCompletedMeV": -73.2,
+  "nGenerated": 22,
+  "eHullMg2IrH5": 28.1,
+  "nGeneratedTried": 30,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-707836:Na->Mg;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1017629:Ni->Ir;",
+    "formula": "MgH3Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-722890:Li->Mg;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-24747:Na->Mg;Rh->Ir;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-733455:Li->Mg;Rh->Ir;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-707836:Na->Mg;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1017629:Ni->Ir;",
+    "formula": "MgH3Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-722890:Li->Mg;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-24747:Na->Mg;Rh->Ir;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-733455:Li->Mg;Rh->Ir;",
+    "formula": "Mg3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-642996:Li->Mg;Os->Ir;",
+    "formula": "Mg4H6Ir",
+    "eHullMeV": 17.1
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "low",
+  "alignnTcK_outOfDomain": 11.03,
+  "seconds": 60
+ },
+ "sub_Ca2H6Ir": {
+  "stem": "sub_Ca2H6Ir",
+  "formula": "Ca2H6Ir",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": -281.8,
+  "eHullCompletedMeV": 0.0,
+  "distCompletedMeV": -67.0,
+  "nGenerated": 20,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 30,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-643047:Ba->Ca;",
+    "formula": "Ca3(H6Ir)2",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-707836:Na->Ca;",
+    "formula": "Ca3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-24747:Na->Ca;Rh->Ir;",
+    "formula": "Ca3H6Ir",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-643047:Ba->Ca;",
+    "formula": "Ca3(H6Ir)2",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-707836:Na->Ca;",
+    "formula": "Ca3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-24747:Na->Ca;Rh->Ir;",
+    "formula": "Ca3H6Ir",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207169:Pd->Ir;",
+    "formula": "CaH3Ir",
+    "eHullMeV": 18.9
+   },
+   {
+    "name": "gen:mp-1207078:Ni->Ir;",
+    "formula": "CaH3Ir",
+    "eHullMeV": 18.9
+   },
+   {
+    "name": "gen:mp-1207079:Pd->Ir;Sr->Ca;",
+    "formula": "CaH3Ir",
+    "eHullMeV": 18.9
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "low",
+  "alignnTcK_outOfDomain": 0.23,
+  "seconds": 905
+ },
+ "sub_Mg2CoH6": {
+  "stem": "sub_Mg2CoH6",
+  "formula": "Mg2CoH6",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": -50.6,
+  "eHullCompletedMeV": 0.0,
+  "distCompletedMeV": -50.6,
+  "nGenerated": 21,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 29,
+  "generatedOnHull": [],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-24747:Na->Mg;Rh->Co;",
+    "formula": "Mg3CoH6",
+    "eHullMeV": 6.9
+   },
+   {
+    "name": "gen:mp-733455:Li->Mg;Rh->Co;",
+    "formula": "Mg3CoH6",
+    "eHullMeV": 6.9
+   },
+   {
+    "name": "gen:mp-707836:Ir->Co;Na->Mg;",
+    "formula": "Mg3CoH6",
+    "eHullMeV": 6.9
+   },
+   {
+    "name": "gen:mp-1017629:Ni->Co;",
+    "formula": "MgCoH3",
+    "eHullMeV": 26.4
+   },
+   {
+    "name": "gen:mp-1207078:Ca->Mg;Ni->Co;",
+    "formula": "MgCoH3",
+    "eHullMeV": 26.4
+   },
+   {
+    "name": "gen:mp-1207169:Ca->Mg;Pd->Co;",
+    "formula": "MgCoH3",
+    "eHullMeV": 26.4
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "low",
+  "alignnTcK_outOfDomain": 0.16,
+  "seconds": 389
+ },
+ "sub_Na2H6Au": {
+  "stem": "sub_Na2H6Au",
+  "formula": "Na2H6Au",
+  "eHullMPOnlyMeV": 36.4,
+  "distMPMeV": 36.4,
+  "eHullCompletedMeV": 93.3,
+  "distCompletedMeV": 93.3,
+  "nGenerated": 23,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 28,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-697096:Pt->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-23954:Pd->Au;",
+    "formula": "Na2H2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147649:Li->Na;Ni->Au;",
+    "formula": "NaH2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643260:Pd->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-644136:Li->Na;Pt->Au;",
+    "formula": "Na2H2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1223664:K->Na;Pt->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-644389:Li->Na;Pd->Au;",
+    "formula": "Na2H2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643257:K->Na;Pd->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-697096:Pt->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-23954:Pd->Au;",
+    "formula": "Na2H2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147649:Li->Na;Ni->Au;",
+    "formula": "NaH2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643260:Pd->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-644136:Li->Na;Pt->Au;",
+    "formula": "Na2H2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1223664:K->Na;Pt->Au;",
+    "formula": "Na2H4Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "refuted",
+  "statusV2": "refuted",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 21.08,
+  "seconds": 199
+ },
+ "gem_Sr2H6Au": {
+  "stem": "gem_Sr2H6Au",
+  "formula": "Sr2H6Au",
+  "eHullMPOnlyMeV": 25.9,
+  "distMPMeV": 25.9,
+  "eHullCompletedMeV": 43.3,
+  "distCompletedMeV": 43.3,
+  "nGenerated": 20,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 23,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-1208839:Pt->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207079:Pd->Au;",
+    "formula": "SrH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643253:Ba->Sr;Pt->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207169:Ca->Sr;Pd->Au;",
+    "formula": "SrH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1022726:Ba->Sr;Cu->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207078:Ca->Sr;Ni->Au;",
+    "formula": "SrH3Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-1208839:Pt->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207079:Pd->Au;",
+    "formula": "SrH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643253:Ba->Sr;Pt->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207169:Ca->Sr;Pd->Au;",
+    "formula": "SrH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1022726:Ba->Sr;Cu->Au;",
+    "formula": "Sr2H6Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 8.12,
+  "seconds": 125
+ },
+ "gem_Ca2H6Au": {
+  "stem": "gem_Ca2H6Au",
+  "formula": "Ca2H6Au",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": -13.3,
+  "eHullCompletedMeV": 10.4,
+  "distCompletedMeV": 10.4,
+  "nGenerated": 25,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 27,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-1207169:Pd->Au;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1227045:Pd->Au;",
+    "formula": "CaH2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1208839:Pt->Au;Sr->Ca;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207078:Ni->Au;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;Sr->Ca;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643253:Ba->Ca;Pt->Au;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207079:Pd->Au;Sr->Ca;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1017629:Mg->Ca;Ni->Au;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1022726:Ba->Ca;Cu->Au;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1017509:Mg->Ca;Ni->Au;",
+    "formula": "CaH2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147650:Cu->Au;K->Ca;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-1207169:Pd->Au;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1227045:Pd->Au;",
+    "formula": "CaH2Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1208839:Pt->Au;Sr->Ca;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1207078:Ni->Au;",
+    "formula": "CaH3Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;Sr->Ca;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643253:Ba->Ca;Pt->Au;",
+    "formula": "Ca2H6Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 3.04,
+  "seconds": 156
+ },
+ "gem_Ba2H6Au": {
+  "stem": "gem_Ba2H6Au",
+  "formula": "Ba2H6Au",
+  "eHullMPOnlyMeV": 49.5,
+  "distMPMeV": 49.5,
+  "eHullCompletedMeV": 82.2,
+  "distCompletedMeV": 82.2,
+  "nGenerated": 20,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 22,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-643253:Pt->Au;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1022726:Cu->Au;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1208839:Pt->Au;Sr->Ba;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;Sr->Ba;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-643253:Pt->Au;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1022726:Cu->Au;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1208839:Pt->Au;Sr->Ba;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1147709:Cu->Au;Sr->Ba;",
+    "formula": "Ba2H6Au",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1227045:Ca->Ba;Pd->Au;",
+    "formula": "BaH2Au",
+    "eHullMeV": 9.9
+   },
+   {
+    "name": "gen:mp-1207079:Pd->Au;Sr->Ba;",
+    "formula": "BaH3Au",
+    "eHullMeV": 12.0
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "refuted",
+  "statusV2": "refuted",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 14.66,
+  "seconds": 129
+ },
+ "sub_Rb2CuH6": {
+  "stem": "sub_Rb2CuH6",
+  "formula": "Rb2CuH6",
+  "eHullMPOnlyMeV": 48.8,
+  "distMPMeV": 48.8,
+  "eHullCompletedMeV": 91.5,
+  "distCompletedMeV": 91.5,
+  "nGenerated": 28,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 30,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-643651:Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-697575:Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-695998:K->Rb;Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643270:K->Rb;Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1181768:Cs->Rb;Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643702:Cs->Rb;Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1184118:Cd->Cu;Cs->Rb;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-643651:Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-697575:Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-695998:K->Rb;Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643270:K->Rb;Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-1181768:Cs->Rb;Zn->Cu;",
+    "formula": "Rb2CuH4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-643702:Cs->Rb;Zn->Cu;",
+    "formula": "Rb3CuH5",
+    "eHullMeV": 0.0
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "refuted",
+  "statusV2": "refuted",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 10.37,
+  "seconds": 159
+ },
+ "gem_Ca_FeAs_2": {
+  "stem": "gem_Ca_FeAs_2",
+  "formula": "Ca(FeAs)2",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": 0.0,
+  "eHullCompletedMeV": 0.0,
+  "distCompletedMeV": 0.0,
+  "nGenerated": 12,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 12,
+  "generatedOnHull": [
+   {
+    "name": "gen:mp-1214761:Ba->Ca;Ru->Fe;",
+    "formula": "Ca(FeAs3)4",
+    "eHullMeV": 0.0
+   }
+  ],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-1214761:Ba->Ca;Ru->Fe;",
+    "formula": "Ca(FeAs3)4",
+    "eHullMeV": 0.0
+   },
+   {
+    "name": "gen:mp-16044:Rh->Fe;",
+    "formula": "Ca(Fe3As2)2",
+    "eHullMeV": 45.7
+   },
+   {
+    "name": "gen:mp-16043:Mg->Ca;Rh->Fe;",
+    "formula": "Ca(Fe3As2)2",
+    "eHullMeV": 45.7
+   },
+   {
+    "name": "gen:mp-16045:Rh->Fe;Sr->Ca;",
+    "formula": "Ca(Fe3As2)2",
+    "eHullMeV": 45.7
+   },
+   {
+    "name": "gen:mp-31234:Ir->Fe;",
+    "formula": "Ca4Fe8As7",
+    "eHullMeV": 49.7
+   },
+   {
+    "name": "gen:mp-987178:Mn->Fe;Rb->Ca;",
+    "formula": "CaFeAs",
+    "eHullMeV": 121.6
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "medium",
+  "alignnTcK_outOfDomain": 0.19,
+  "seconds": 170
+ },
+ "gem_BaV3Sb5": {
+  "stem": "gem_BaV3Sb5",
+  "formula": "BaV3Sb5",
+  "eHullMPOnlyMeV": 0.0,
+  "distMPMeV": -87.1,
+  "eHullCompletedMeV": 0.0,
+  "distCompletedMeV": -87.1,
+  "nGenerated": 1,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 1,
+  "generatedOnHull": [],
+  "generatedLowest": [
+   {
+    "name": "gen:mp-1026414:Mg->Ba;Ti->V;",
+    "formula": "Ba14VSb",
+    "eHullMeV": 140.8
+   }
+  ],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "low",
+  "alignnTcK_outOfDomain": 0.41,
+  "seconds": 81
+ },
+ "gem_CaCuO2": {
+  "stem": "gem_CaCuO2",
+  "formula": "CaCuO2",
+  "eHullMPOnlyMeV": 1.9,
+  "distMPMeV": 1.9,
+  "eHullCompletedMeV": 1.9,
+  "distCompletedMeV": null,
+  "nGenerated": 0,
+  "eHullMg2IrH5": null,
+  "nGeneratedTried": 0,
+  "generatedOnHull": [],
+  "generatedLowest": [],
+  "imaginaryModes": 0,
+  "status": "ml_stable",
+  "statusV2": "ml_stable",
+  "hullConfidence": "high",
+  "alignnTcK_outOfDomain": 0.72,
+  "seconds": 5
+ }
+}

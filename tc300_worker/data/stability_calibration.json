@@ -1,0 +1,135 @@
+{
+ "id": "mp-2026-12-16",
+ "label": "fitted on Materials Project DFT hull distances (in training data!)",
+ "nu": 4.0,
+ "leakSigma": 20.0,
+ "stableLimitMeV": 50.0,
+ "models": {
+  "mace-mp-0b3": {
+   "all": {
+    "bias": -25.18387036381149,
+    "sigmaFit": 20.026678892532185,
+    "nu": 4.0,
+    "n": 21,
+    "nCensored": 8,
+    "nll": 61.47181318687948,
+    "sigmaUsed": 28.303142360250288,
+    "maeClippedMeV": 31.1
+   },
+   "hydride": {
+    "bias": -25.18387036381149,
+    "sigmaFit": 20.026678892532185,
+    "nu": 4.0,
+    "n": 21,
+    "nCensored": 8,
+    "nll": 61.47181318687948,
+    "sigmaUsed": 28.303142360250288,
+    "maeClippedMeV": 31.1
+   }
+  },
+  "mace-mpa-0": {
+   "all": {
+    "bias": -3.80656749930891,
+    "sigmaFit": 19.37367950926048,
+    "nu": 4.0,
+    "n": 369,
+    "nCensored": 137,
+    "nll": 1164.3681509084306,
+    "sigmaUsed": 27.844917987445022,
+    "maeClippedMeV": 21.2
+   },
+   "hydride": {
+    "bias": -0.5186933322185713,
+    "sigmaFit": 16.2134632350641,
+    "nu": 4.0,
+    "n": 74,
+    "nCensored": 27,
+    "nll": 220.45844998079045,
+    "sigmaUsed": 25.746385961427194,
+    "maeClippedMeV": 15.1
+   },
+   "boride-carbide": {
+    "bias": -2.4822341098664005,
+    "sigmaFit": 11.99589888888666,
+    "nu": 4.0,
+    "n": 85,
+    "nCensored": 34,
+    "nll": 227.61649028715271,
+    "sigmaUsed": 23.321697840260093,
+    "maeClippedMeV": 11.0
+   },
+   "other": {
+    "bias": -3.7224470461897834,
+    "sigmaFit": 15.50845464094927,
+    "nu": 4.0,
+    "n": 27,
+    "nCensored": 12,
+    "nll": 69.80265672484519,
+    "sigmaUsed": 25.30834181352822,
+    "maeClippedMeV": 16.6
+   },
+   "oxide": {
+    "bias": -6.167124382612667,
+    "sigmaFit": 25.114034694311073,
+    "nu": 4.0,
+    "n": 183,
+    "nCensored": 64,
+    "nll": 634.460372426268,
+    "sigmaUsed": 32.104746356684714,
+    "maeClippedMeV": 28.6
+   }
+  },
+  "orb-v3": {
+   "all": {
+    "bias": -2.845819359994011,
+    "sigmaFit": 11.85022533006694,
+    "nu": 4.0,
+    "n": 369,
+    "nCensored": 137,
+    "nll": 1036.9784305591143,
+    "sigmaUsed": 23.24710391367837,
+    "maeClippedMeV": 13.6
+   },
+   "hydride": {
+    "bias": -1.0995154197960275,
+    "sigmaFit": 9.099571673814753,
+    "nu": 4.0,
+    "n": 74,
+    "nCensored": 27,
+    "nll": 199.38892502409962,
+    "sigmaUsed": 21.97276051493967,
+    "maeClippedMeV": 9.2
+   },
+   "boride-carbide": {
+    "bias": -2.5755886170002436,
+    "sigmaFit": 8.62222502802078,
+    "nu": 4.0,
+    "n": 85,
+    "nCensored": 34,
+    "nll": 204.06780528107421,
+    "sigmaUsed": 21.779411480428664,
+    "maeClippedMeV": 7.9
+   },
+   "other": {
+    "bias": -3.4226982321866344,
+    "sigmaFit": 8.006635330080405,
+    "nu": 4.0,
+    "n": 27,
+    "nCensored": 12,
+    "nll": 59.57979671835564,
+    "sigmaUsed": 21.543124409168037,
+    "maeClippedMeV": 9.7
+   },
+   "oxide": {
+    "bias": -3.571241553521,
+    "sigmaFit": 15.243802350529975,
+    "nu": 4.0,
+    "n": 183,
+    "nCensored": 64,
+    "nll": 564.4185217487308,
+    "sigmaUsed": 25.14703779974936,
+    "maeClippedMeV": 18.3
+   }
+  }
+ }
+}

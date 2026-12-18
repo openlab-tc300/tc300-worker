@@ -1,0 +1,3406 @@
+{
+ "model": "orb-v3",
+ "rows": [
+  {
+   "system": "H-Li",
+   "id": "mp-23703",
+   "formula": "LiH",
+   "nsites": 2,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -500.18,
+   "split": "test"
+  },
+  {
+   "system": "H-Na",
+   "id": "mp-23870",
+   "formula": "NaH",
+   "nsites": 2,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -294.76,
+   "split": "test"
+  },
+  {
+   "system": "H-Na",
+   "id": "mp-1009220",
+   "formula": "NaH",
+   "nsites": 2,
+   "dftEHullMeV": 157.43,
+   "mlSignedMeV": 152.63,
+   "split": "test"
+  },
+  {
+   "system": "H-K",
+   "id": "mp-24084",
+   "formula": "KH",
+   "nsites": 2,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -294.19,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-23710",
+   "formula": "MgH2",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -292.35,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-23711",
+   "formula": "MgH2",
+   "nsites": 12,
+   "dftEHullMeV": 0.67,
+   "mlSignedMeV": 1.42,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-1102038",
+   "formula": "MgH2",
+   "nsites": 12,
+   "dftEHullMeV": 31.12,
+   "mlSignedMeV": 30.01,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-23712",
+   "formula": "MgH2",
+   "nsites": 12,
+   "dftEHullMeV": 81.65,
+   "mlSignedMeV": 90.59,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-1008901",
+   "formula": "MgH2",
+   "nsites": 3,
+   "dftEHullMeV": 109.39,
+   "mlSignedMeV": 95.61,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg",
+   "id": "mp-569051",
+   "formula": "MgH2",
+   "nsites": 12,
+   "dftEHullMeV": 40.42,
+   "mlSignedMeV": 38.65,
+   "split": "test"
+  },
+  {
+   "system": "H-Ca",
+   "id": "mp-23713",
+   "formula": "CaH2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -680.78,
+   "split": "test"
+  },
+  {
+   "system": "H-Ca",
+   "id": "mp-24809",
+   "formula": "CaH2",
+   "nsites": 6,
+   "dftEHullMeV": 55.91,
+   "mlSignedMeV": 50.1,
+   "split": "test"
+  },
+  {
+   "system": "H-Ca",
+   "id": "mp-1181926",
+   "formula": "CaH2",
+   "nsites": 12,
+   "dftEHullMeV": 55.5,
+   "mlSignedMeV": -0.0,
+   "split": "test"
+  },
+  {
+   "system": "H-Ca",
+   "id": "mp-1205322",
+   "formula": "CaH2",
+   "nsites": 6,
+   "dftEHullMeV": 56.2,
+   "mlSignedMeV": 50.1,
+   "split": "test"
+  },
+  {
+   "system": "H-Sr",
+   "id": "mp-23714",
+   "formula": "SrH2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -657.87,
+   "split": "test"
+  },
+  {
+   "system": "H-Sr",
+   "id": "mp-23759",
+   "formula": "SrH2",
+   "nsites": 6,
+   "dftEHullMeV": 43.83,
+   "mlSignedMeV": 41.81,
+   "split": "test"
+  },
+  {
+   "system": "H-Sr",
+   "id": "mp-1179094",
+   "formula": "SrH2",
+   "nsites": 6,
+   "dftEHullMeV": 44.13,
+   "mlSignedMeV": 41.81,
+   "split": "test"
+  },
+  {
+   "system": "H-Ba",
+   "id": "mp-23715",
+   "formula": "BaH2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -607.12,
+   "split": "fit"
+  },
+  {
+   "system": "H-Ba",
+   "id": "mp-1182102",
+   "formula": "BaH2",
+   "nsites": 6,
+   "dftEHullMeV": 27.74,
+   "mlSignedMeV": 25.53,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H",
+   "id": "mp-1106356",
+   "formula": "AlH3",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -144.58,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H",
+   "id": "mp-23933",
+   "formula": "AlH3",
+   "nsites": 8,
+   "dftEHullMeV": 9.11,
+   "mlSignedMeV": 3.51,
+   "split": "fit"
+  },
+  {
+   "system": "H-Y",
+   "id": "mp-24650",
+   "formula": "YH2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -26.11,
+   "split": "test"
+  },
+  {
+   "system": "H-Y",
+   "id": "mp-1084805",
+   "formula": "YH3",
+   "nsites": 8,
+   "dftEHullMeV": 8.54,
+   "mlSignedMeV": 4.93,
+   "split": "test"
+  },
+  {
+   "system": "H-Y",
+   "id": "mp-24513",
+   "formula": "YH3",
+   "nsites": 8,
+   "dftEHullMeV": 185.68,
+   "mlSignedMeV": 184.32,
+   "split": "test"
+  },
+  {
+   "system": "H-Y",
+   "id": "mp-1205301",
+   "formula": "Y3H",
+   "nsites": 16,
+   "dftEHullMeV": 12.66,
+   "mlSignedMeV": 11.72,
+   "split": "test"
+  },
+  {
+   "system": "H-Y",
+   "id": "mp-569037",
+   "formula": "Y3H2",
+   "nsites": 10,
+   "dftEHullMeV": 15.41,
+   "mlSignedMeV": 12.02,
+   "split": "test"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-24153",
+   "formula": "LaH2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -35.48,
+   "split": "fit"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-1018144",
+   "formula": "LaH3",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -61.87,
+   "split": "fit"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-1103808",
+   "formula": "La4H9",
+   "nsites": 13,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -0.95,
+   "split": "fit"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-973064",
+   "formula": "LaH3",
+   "nsites": 4,
+   "dftEHullMeV": 3.21,
+   "mlSignedMeV": 0.3,
+   "split": "fit"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-1104116",
+   "formula": "La2H5",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -6.27,
+   "split": "fit"
+  },
+  {
+   "system": "H-La",
+   "id": "mp-1103947",
+   "formula": "La2H5",
+   "nsites": 14,
+   "dftEHullMeV": 0.26,
+   "mlSignedMeV": 0.0,
+   "split": "fit"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-24726",
+   "formula": "TiH2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -81.58,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-24161",
+   "formula": "TiH2",
+   "nsites": 3,
+   "dftEHullMeV": 0.05,
+   "mlSignedMeV": 1.14,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-1060435",
+   "formula": "TiH",
+   "nsites": 2,
+   "dftEHullMeV": 44.78,
+   "mlSignedMeV": 50.68,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-1077482",
+   "formula": "TiH2",
+   "nsites": 6,
+   "dftEHullMeV": 87.03,
+   "mlSignedMeV": 101.72,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-998969",
+   "formula": "TiH",
+   "nsites": 4,
+   "dftEHullMeV": 227.8,
+   "mlSignedMeV": 222.32,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-690760",
+   "formula": "TiH",
+   "nsites": 8,
+   "dftEHullMeV": 1.7,
+   "mlSignedMeV": 23.32,
+   "split": "test"
+  },
+  {
+   "system": "H-Ti",
+   "id": "mp-1101754",
+   "formula": "Ti4H7",
+   "nsites": 11,
+   "dftEHullMeV": 2.63,
+   "mlSignedMeV": 6.04,
+   "split": "test"
+  },
+  {
+   "system": "H-Zr",
+   "id": "mp-24286",
+   "formula": "ZrH2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -347.52,
+   "split": "test"
+  },
+  {
+   "system": "H-Zr",
+   "id": "mp-24155",
+   "formula": "ZrH2",
+   "nsites": 3,
+   "dftEHullMeV": 6.8,
+   "mlSignedMeV": 8.15,
+   "split": "test"
+  },
+  {
+   "system": "H-Zr",
+   "id": "mp-632219",
+   "formula": "ZrH",
+   "nsites": 2,
+   "dftEHullMeV": 96.27,
+   "mlSignedMeV": 75.51,
+   "split": "test"
+  },
+  {
+   "system": "H-Zr",
+   "id": "mp-972087",
+   "formula": "ZrH3",
+   "nsites": 4,
+   "dftEHullMeV": 115.31,
+   "mlSignedMeV": 125.65,
+   "split": "test"
+  },
+  {
+   "system": "H-Zr",
+   "id": "mp-697179",
+   "formula": "ZrH",
+   "nsites": 8,
+   "dftEHullMeV": 0.25,
+   "mlSignedMeV": 18.98,
+   "split": "test"
+  },
+  {
+   "system": "H-Pd",
+   "id": "mp-1184548",
+   "formula": "HPd",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -51.77,
+   "split": "fit"
+  },
+  {
+   "system": "H-Pd",
+   "id": "mp-1224413",
+   "formula": "H3Pd4",
+   "nsites": 7,
+   "dftEHullMeV": 2.75,
+   "mlSignedMeV": 8.48,
+   "split": "fit"
+  },
+  {
+   "system": "H-Pd",
+   "id": "mp-24289",
+   "formula": "HPd",
+   "nsites": 2,
+   "dftEHullMeV": 20.14,
+   "mlSignedMeV": 30.85,
+   "split": "fit"
+  },
+  {
+   "system": "H-Pd",
+   "id": "mp-1224352",
+   "formula": "H4Pd3",
+   "nsites": 7,
+   "dftEHullMeV": 124.74,
+   "mlSignedMeV": 88.52,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H-Li",
+   "id": "mp-31096",
+   "formula": "Li3AlH6",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -22.67,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H-Li",
+   "id": "mp-976291",
+   "formula": "LiAlH4",
+   "nsites": 12,
+   "dftEHullMeV": 20.43,
+   "mlSignedMeV": 17.4,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H-Li",
+   "id": "mp-1180547",
+   "formula": "LiAlH4",
+   "nsites": 12,
+   "dftEHullMeV": 21.87,
+   "mlSignedMeV": 17.5,
+   "split": "fit"
+  },
+  {
+   "system": "Al-H-Na",
+   "id": "mp-23704",
+   "formula": "NaAlH4",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -18.64,
+   "split": "test"
+  },
+  {
+   "system": "Al-H-Na",
+   "id": "mp-23705",
+   "formula": "Na3AlH6",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -9.68,
+   "split": "test"
+  },
+  {
+   "system": "Al-H-Na",
+   "id": "mp-1102924",
+   "formula": "NaAlH4",
+   "nsites": 12,
+   "dftEHullMeV": 22.09,
+   "mlSignedMeV": 20.57,
+   "split": "test"
+  },
+  {
+   "system": "Al-H-Na",
+   "id": "mp-1210172",
+   "formula": "NaAlH2",
+   "nsites": 16,
+   "dftEHullMeV": 291.05,
+   "mlSignedMeV": 291.07,
+   "split": "test"
+  },
+  {
+   "system": "Fe-H-Mg",
+   "id": "mp-23804",
+   "formula": "Mg2FeH6",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -193.66,
+   "split": "test"
+  },
+  {
+   "system": "Co-H-Mg",
+   "id": "mp-642660",
+   "formula": "Mg2CoH5",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -126.24,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1017629",
+   "formula": "MgNiH3",
+   "nsites": 5,
+   "dftEHullMeV": 4.99,
+   "mlSignedMeV": 4.57,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1008881",
+   "formula": "MgNiH",
+   "nsites": 3,
+   "dftEHullMeV": 38.38,
+   "mlSignedMeV": 42.75,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1078818",
+   "formula": "Mg2NiH2",
+   "nsites": 10,
+   "dftEHullMeV": 105.66,
+   "mlSignedMeV": 108.32,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1017509",
+   "formula": "MgNiH2",
+   "nsites": 4,
+   "dftEHullMeV": 30.41,
+   "mlSignedMeV": 28.71,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1222151",
+   "formula": "Mg2NiH4",
+   "nsites": 7,
+   "dftEHullMeV": 37.89,
+   "mlSignedMeV": 33.27,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ni",
+   "id": "mp-1180401",
+   "formula": "Mg2NiH4",
+   "nsites": 14,
+   "dftEHullMeV": 100.75,
+   "mlSignedMeV": 90.66,
+   "split": "test"
+  },
+  {
+   "system": "H-K-Pt",
+   "id": "mp-643279",
+   "formula": "K2H6Pt",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -119.89,
+   "split": "test"
+  },
+  {
+   "system": "H-K-Pt",
+   "id": "mp-642821",
+   "formula": "K3H5Pt",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 12.72,
+   "split": "test"
+  },
+  {
+   "system": "H-K-Pt",
+   "id": "mp-1223664",
+   "formula": "K2H4Pt",
+   "nsites": 7,
+   "dftEHullMeV": 8.79,
+   "mlSignedMeV": -0.63,
+   "split": "test"
+  },
+  {
+   "system": "H-K-Pt",
+   "id": "mp-974713",
+   "formula": "K2H4Pt",
+   "nsites": 14,
+   "dftEHullMeV": 8.66,
+   "mlSignedMeV": -57.43,
+   "split": "test"
+  },
+  {
+   "system": "H-Na-Pd",
+   "id": "mp-23954",
+   "formula": "Na2H2Pd",
+   "nsites": 5,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -75.23,
+   "split": "test"
+  },
+  {
+   "system": "H-Na-Pd",
+   "id": "mp-643260",
+   "formula": "Na2H4Pd",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -116.26,
+   "split": "test"
+  },
+  {
+   "system": "H-Na-Pd",
+   "id": "mp-643273",
+   "formula": "NaH2Pd3",
+   "nsites": 6,
+   "dftEHullMeV": 24.3,
+   "mlSignedMeV": -38.07,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ru",
+   "id": "mp-697030",
+   "formula": "Mg2H6Ru",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -255.08,
+   "split": "test"
+  },
+  {
+   "system": "H-Mg-Ru",
+   "id": "mp-643023",
+   "formula": "Mg2H4Ru",
+   "nsites": 14,
+   "dftEHullMeV": 69.14,
+   "mlSignedMeV": -28.82,
+   "split": "test"
+  },
+  {
+   "system": "H-Ir-Na",
+   "id": "mp-1022729",
+   "formula": "Na2H6Ir",
+   "nsites": 9,
+   "dftEHullMeV": 150.81,
+   "mlSignedMeV": 141.05,
+   "split": "fit"
+  },
+  {
+   "system": "H-Rh-Sr",
+   "id": "mp-35152",
+   "formula": "Sr2H5Rh",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -168.85,
+   "split": "fit"
+  },
+  {
+   "system": "B-Mg",
+   "id": "mp-763",
+   "formula": "MgB2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -22.54,
+   "split": "fit"
+  },
+  {
+   "system": "B-Mg",
+   "id": "mp-365",
+   "formula": "MgB4",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 14.04,
+   "split": "fit"
+  },
+  {
+   "system": "B-Mg",
+   "id": "mp-1023515",
+   "formula": "Mg15B",
+   "nsites": 16,
+   "dftEHullMeV": 194.33,
+   "mlSignedMeV": 202.76,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ca",
+   "id": "mp-865",
+   "formula": "CaB6",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -136.41,
+   "split": "test"
+  },
+  {
+   "system": "B-Ca",
+   "id": "mp-1213975",
+   "formula": "CaB4",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -6.04,
+   "split": "test"
+  },
+  {
+   "system": "B-Ca",
+   "id": "mp-1009695",
+   "formula": "CaB2",
+   "nsites": 3,
+   "dftEHullMeV": 192.03,
+   "mlSignedMeV": 192.8,
+   "split": "test"
+  },
+  {
+   "system": "B-Sr",
+   "id": "mp-242",
+   "formula": "SrB6",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -455.89,
+   "split": "test"
+  },
+  {
+   "system": "Al-B",
+   "id": "mp-944",
+   "formula": "AlB2",
+   "nsites": 3,
+   "dftEHullMeV": 10.14,
+   "mlSignedMeV": -52.25,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ti",
+   "id": "mp-1145",
+   "formula": "TiB2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -339.29,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ti",
+   "id": "mp-1025170",
+   "formula": "Ti3B4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 7.68,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ti",
+   "id": "mp-7857",
+   "formula": "TiB",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -28.43,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ti",
+   "id": "mp-1025149",
+   "formula": "Ti2B",
+   "nsites": 6,
+   "dftEHullMeV": 160.3,
+   "mlSignedMeV": 158.29,
+   "split": "fit"
+  },
+  {
+   "system": "B-Ti",
+   "id": "mp-1245924",
+   "formula": "TiB12",
+   "nsites": 13,
+   "dftEHullMeV": 150.04,
+   "mlSignedMeV": 150.71,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-450",
+   "formula": "NbB2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -73.72,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-2580",
+   "formula": "NbB",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -43.09,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-10255",
+   "formula": "Nb3B4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -6.64,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-1102394",
+   "formula": "Nb5B6",
+   "nsites": 11,
+   "dftEHullMeV": 1.28,
+   "mlSignedMeV": -0.92,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-1080021",
+   "formula": "Nb2B3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -4.54,
+   "split": "fit"
+  },
+  {
+   "system": "B-Nb",
+   "id": "mp-20689",
+   "formula": "Nb3B2",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -21.81,
+   "split": "fit"
+  },
+  {
+   "system": "B-Y",
+   "id": "mp-1542",
+   "formula": "YB2",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -72.77,
+   "split": "fit"
+  },
+  {
+   "system": "B-Y",
+   "id": "mp-7817",
+   "formula": "YB12",
+   "nsites": 13,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -26.65,
+   "split": "fit"
+  },
+  {
+   "system": "B-Y",
+   "id": "mp-637",
+   "formula": "YB4",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -140.64,
+   "split": "fit"
+  },
+  {
+   "system": "B-Y",
+   "id": "mp-2203",
+   "formula": "YB6",
+   "nsites": 7,
+   "dftEHullMeV": 28.52,
+   "mlSignedMeV": 31.26,
+   "split": "fit"
+  },
+  {
+   "system": "B-La",
+   "id": "mp-2680",
+   "formula": "LaB6",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -156.17,
+   "split": "fit"
+  },
+  {
+   "system": "B-La",
+   "id": "mp-7283",
+   "formula": "LaB4",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -46.9,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-631",
+   "formula": "TiC",
+   "nsites": 2,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -218.44,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-10721",
+   "formula": "Ti2C",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -13.67,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-27919",
+   "formula": "Ti8C5",
+   "nsites": 13,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -32.58,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-1217106",
+   "formula": "Ti2C",
+   "nsites": 3,
+   "dftEHullMeV": 9.43,
+   "mlSignedMeV": 4.3,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-1094034",
+   "formula": "Ti3C2",
+   "nsites": 10,
+   "dftEHullMeV": 49.72,
+   "mlSignedMeV": 56.96,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ti",
+   "id": "mp-1217090",
+   "formula": "Ti8C5",
+   "nsites": 13,
+   "dftEHullMeV": 28.1,
+   "mlSignedMeV": 28.36,
+   "split": "fit"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-2760",
+   "formula": "Nb6C5",
+   "nsites": 11,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -78.66,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-569989",
+   "formula": "Nb2C",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -67.92,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-2318",
+   "formula": "Nb2C",
+   "nsites": 3,
+   "dftEHullMeV": 18.11,
+   "mlSignedMeV": 7.85,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-910",
+   "formula": "NbC",
+   "nsites": 2,
+   "dftEHullMeV": 41.03,
+   "mlSignedMeV": 44.36,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-1220515",
+   "formula": "Nb4C3",
+   "nsites": 7,
+   "dftEHullMeV": 54.11,
+   "mlSignedMeV": 63.46,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-1094093",
+   "formula": "NbC",
+   "nsites": 4,
+   "dftEHullMeV": 145.66,
+   "mlSignedMeV": 142.02,
+   "split": "test"
+  },
+  {
+   "system": "C-Nb",
+   "id": "mp-32679",
+   "formula": "Nb10C7",
+   "nsites": 17,
+   "dftEHullMeV": 39.8,
+   "mlSignedMeV": 37.65,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-1871",
+   "formula": "Fe2C",
+   "nsites": 6,
+   "dftEHullMeV": 59.37,
+   "mlSignedMeV": 38.45,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-1078579",
+   "formula": "Fe4C",
+   "nsites": 10,
+   "dftEHullMeV": 132.54,
+   "mlSignedMeV": 115.29,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-1070333",
+   "formula": "Fe4C",
+   "nsites": 5,
+   "dftEHullMeV": 278.57,
+   "mlSignedMeV": 241.42,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-13154",
+   "formula": "Fe3C",
+   "nsites": 8,
+   "dftEHullMeV": 55.78,
+   "mlSignedMeV": 34.41,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-510623",
+   "formula": "Fe3C",
+   "nsites": 16,
+   "dftEHullMeV": 56.13,
+   "mlSignedMeV": 33.15,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-2794",
+   "formula": "Fe5C2",
+   "nsites": 14,
+   "dftEHullMeV": 59.2,
+   "mlSignedMeV": 31.98,
+   "split": "test"
+  },
+  {
+   "system": "C-Fe",
+   "id": "mp-18257",
+   "formula": "Fe7C3",
+   "nsites": 20,
+   "dftEHullMeV": 80.4,
+   "mlSignedMeV": 57.02,
+   "split": "test"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-1552",
+   "formula": "Mo2C",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -52.02,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-2305",
+   "formula": "MoC",
+   "nsites": 2,
+   "dftEHullMeV": 1.5,
+   "mlSignedMeV": -8.06,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-1221498",
+   "formula": "Mo2C",
+   "nsites": 3,
+   "dftEHullMeV": 66.41,
+   "mlSignedMeV": 69.01,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-1221473",
+   "formula": "Mo3C2",
+   "nsites": 5,
+   "dftEHullMeV": 133.46,
+   "mlSignedMeV": 135.31,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-2746",
+   "formula": "MoC",
+   "nsites": 2,
+   "dftEHullMeV": 298.4,
+   "mlSignedMeV": 306.45,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-1221489",
+   "formula": "Mo3C2",
+   "nsites": 10,
+   "dftEHullMeV": 162.74,
+   "mlSignedMeV": 153.97,
+   "split": "fit"
+  },
+  {
+   "system": "C-Mo",
+   "id": "mp-1221488",
+   "formula": "Mo4C3",
+   "nsites": 7,
+   "dftEHullMeV": 193.87,
+   "mlSignedMeV": 173.67,
+   "split": "fit"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-917",
+   "formula": "CaC2",
+   "nsites": 6,
+   "dftEHullMeV": 14.44,
+   "mlSignedMeV": 7.78,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-2482",
+   "formula": "CaC2",
+   "nsites": 3,
+   "dftEHullMeV": 22.22,
+   "mlSignedMeV": 13.12,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-1227257",
+   "formula": "CaC2",
+   "nsites": 3,
+   "dftEHullMeV": 55.58,
+   "mlSignedMeV": 54.87,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-1009653",
+   "formula": "CaC2",
+   "nsites": 3,
+   "dftEHullMeV": 205.21,
+   "mlSignedMeV": 194.7,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-1575",
+   "formula": "CaC2",
+   "nsites": 6,
+   "dftEHullMeV": 15.16,
+   "mlSignedMeV": 7.87,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-2382752",
+   "formula": "CaC2",
+   "nsites": 6,
+   "dftEHullMeV": 16.26,
+   "mlSignedMeV": 15.56,
+   "split": "test"
+  },
+  {
+   "system": "C-Ca",
+   "id": "mp-1077545",
+   "formula": "CaC2",
+   "nsites": 6,
+   "dftEHullMeV": 19.61,
+   "mlSignedMeV": 13.57,
+   "split": "test"
+  },
+  {
+   "system": "C-Y",
+   "id": "mp-1334",
+   "formula": "Y2C",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -104.4,
+   "split": "test"
+  },
+  {
+   "system": "C-Y",
+   "id": "mp-9459",
+   "formula": "Y4C5",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -42.17,
+   "split": "test"
+  },
+  {
+   "system": "C-Y",
+   "id": "mp-1695",
+   "formula": "Y2C3",
+   "nsites": 20,
+   "dftEHullMeV": 44.3,
+   "mlSignedMeV": 46.48,
+   "split": "test"
+  },
+  {
+   "system": "C-Y",
+   "id": "mp-313",
+   "formula": "YC2",
+   "nsites": 3,
+   "dftEHullMeV": 68.52,
+   "mlSignedMeV": 67.07,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-1238815",
+   "formula": "B4C",
+   "nsites": 15,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 3.68,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-576",
+   "formula": "B13C2",
+   "nsites": 15,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -42.97,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-696746",
+   "formula": "B4C",
+   "nsites": 15,
+   "dftEHullMeV": 71.34,
+   "mlSignedMeV": 75.14,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-1077125",
+   "formula": "BC5",
+   "nsites": 6,
+   "dftEHullMeV": 250.32,
+   "mlSignedMeV": 240.82,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-1078935",
+   "formula": "BC7",
+   "nsites": 8,
+   "dftEHullMeV": 215.38,
+   "mlSignedMeV": 212.05,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-1079661",
+   "formula": "BC7",
+   "nsites": 8,
+   "dftEHullMeV": 245.66,
+   "mlSignedMeV": 233.78,
+   "split": "test"
+  },
+  {
+   "system": "B-C",
+   "id": "mp-1079046",
+   "formula": "BC7",
+   "nsites": 8,
+   "dftEHullMeV": 247.44,
+   "mlSignedMeV": 236.37,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Mg",
+   "id": "mp-1079629",
+   "formula": "Mg(BC)2",
+   "nsites": 10,
+   "dftEHullMeV": 10.02,
+   "mlSignedMeV": 8.68,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Li",
+   "id": "mp-9244",
+   "formula": "LiBC",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -256.28,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Li",
+   "id": "mp-569450",
+   "formula": "LiB6C",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -17.3,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Li",
+   "id": "mp-1222682",
+   "formula": "Li(BC)2",
+   "nsites": 5,
+   "dftEHullMeV": 259.06,
+   "mlSignedMeV": 251.11,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Ca",
+   "id": "mp-10289",
+   "formula": "Ca(BC)2",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -114.96,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Ca",
+   "id": "mp-1227328",
+   "formula": "Ca(BC3)2",
+   "nsites": 9,
+   "dftEHullMeV": 29.55,
+   "mlSignedMeV": 30.13,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Ca",
+   "id": "mp-15607",
+   "formula": "Ca(BC)2",
+   "nsites": 10,
+   "dftEHullMeV": 144.94,
+   "mlSignedMeV": 150.05,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Ca",
+   "id": "mp-1238800",
+   "formula": "CaBC",
+   "nsites": 6,
+   "dftEHullMeV": 207.01,
+   "mlSignedMeV": 216.8,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Sc",
+   "id": "mp-10343",
+   "formula": "Sc2BC2",
+   "nsites": 5,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -54.26,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Sc",
+   "id": "mp-1232372",
+   "formula": "ScBC",
+   "nsites": 6,
+   "dftEHullMeV": 1.14,
+   "mlSignedMeV": 0.93,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Sc",
+   "id": "mp-27693",
+   "formula": "Sc(BC)2",
+   "nsites": 20,
+   "dftEHullMeV": 44.95,
+   "mlSignedMeV": 51.01,
+   "split": "test"
+  },
+  {
+   "system": "B-C-Y",
+   "id": "mp-29896",
+   "formula": "Y2B3C2",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -12.66,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Y",
+   "id": "mp-1078866",
+   "formula": "Y(BC)2",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -20.55,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Y",
+   "id": "mp-1232379",
+   "formula": "YBC",
+   "nsites": 6,
+   "dftEHullMeV": 176.22,
+   "mlSignedMeV": 171.87,
+   "split": "fit"
+  },
+  {
+   "system": "B-C-Y",
+   "id": "mp-15955",
+   "formula": "Y(BC)2",
+   "nsites": 10,
+   "dftEHullMeV": 143.15,
+   "mlSignedMeV": 140.85,
+   "split": "fit"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-363",
+   "formula": "NbGe2",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -94.01,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-1188215",
+   "formula": "Nb5Ge3",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -59.94,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-16842",
+   "formula": "Nb5Ge3",
+   "nsites": 16,
+   "dftEHullMeV": 3.31,
+   "mlSignedMeV": 6.64,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-1373",
+   "formula": "Nb3Ge",
+   "nsites": 8,
+   "dftEHullMeV": 53.67,
+   "mlSignedMeV": 40.86,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-571322",
+   "formula": "Nb3Ge",
+   "nsites": 4,
+   "dftEHullMeV": 134.55,
+   "mlSignedMeV": 143.48,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-1220710",
+   "formula": "Nb3Ge",
+   "nsites": 16,
+   "dftEHullMeV": 220.63,
+   "mlSignedMeV": 212.36,
+   "split": "test"
+  },
+  {
+   "system": "Ge-Nb",
+   "id": "mp-1220831",
+   "formula": "Nb10Ge7",
+   "nsites": 17,
+   "dftEHullMeV": 8.18,
+   "mlSignedMeV": 12.29,
+   "split": "test"
+  },
+  {
+   "system": "Al-Nb",
+   "id": "mp-1842",
+   "formula": "NbAl3",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -323.3,
+   "split": "test"
+  },
+  {
+   "system": "Al-Nb",
+   "id": "mp-796",
+   "formula": "Nb3Al",
+   "nsites": 8,
+   "dftEHullMeV": 46.07,
+   "mlSignedMeV": 34.39,
+   "split": "test"
+  },
+  {
+   "system": "Al-Nb",
+   "id": "mp-1220481",
+   "formula": "Nb4Al",
+   "nsites": 5,
+   "dftEHullMeV": 104.45,
+   "mlSignedMeV": 78.63,
+   "split": "test"
+  },
+  {
+   "system": "Nb-Sn",
+   "id": "mp-1326",
+   "formula": "Nb3Sn",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -93.04,
+   "split": "fit"
+  },
+  {
+   "system": "Nb-Sn",
+   "id": "mp-1046",
+   "formula": "NbSn2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -43.06,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-2567",
+   "formula": "V3Si",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -75.69,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-10711",
+   "formula": "VSi2",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -162.52,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-568671",
+   "formula": "V5Si3",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -69.95,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-11190",
+   "formula": "VSi2",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 0.06,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-1188102",
+   "formula": "V5Si3",
+   "nsites": 16,
+   "dftEHullMeV": 33.68,
+   "mlSignedMeV": 30.98,
+   "split": "fit"
+  },
+  {
+   "system": "Si-V",
+   "id": "mp-570483",
+   "formula": "V5Si3",
+   "nsites": 16,
+   "dftEHullMeV": 52.97,
+   "mlSignedMeV": 50.5,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-2499",
+   "formula": "BaSi",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -37.16,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-9905",
+   "formula": "Ba2Si",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -13.54,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-7655",
+   "formula": "BaSi2",
+   "nsites": 3,
+   "dftEHullMeV": 13.9,
+   "mlSignedMeV": 12.16,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-7701",
+   "formula": "BaSi2",
+   "nsites": 3,
+   "dftEHullMeV": 36.02,
+   "mlSignedMeV": 35.36,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-1480",
+   "formula": "BaSi6",
+   "nsites": 14,
+   "dftEHullMeV": 113.24,
+   "mlSignedMeV": 63.94,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-1067235",
+   "formula": "BaSi",
+   "nsites": 4,
+   "dftEHullMeV": 0.72,
+   "mlSignedMeV": -0.2,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Si",
+   "id": "mp-7275",
+   "formula": "BaSi2",
+   "nsites": 12,
+   "dftEHullMeV": 13.44,
+   "mlSignedMeV": 9.73,
+   "split": "test"
+  },
+  {
+   "system": "As-Ca-Fe",
+   "id": "mp-1068300",
+   "formula": "Ca(FeAs)2",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -20.25,
+   "split": "fit"
+  },
+  {
+   "system": "As-Ca-Fe",
+   "id": "mp-1105435",
+   "formula": "CaFe5As3",
+   "nsites": 18,
+   "dftEHullMeV": 50.17,
+   "mlSignedMeV": 40.83,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-1692",
+   "formula": "CuO",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -119.58,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-361",
+   "formula": "Cu2O",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -25.0,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-704645",
+   "formula": "CuO",
+   "nsites": 4,
+   "dftEHullMeV": 0.26,
+   "mlSignedMeV": -0.04,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-1178476",
+   "formula": "Cu3O4",
+   "nsites": 14,
+   "dftEHullMeV": 28.0,
+   "mlSignedMeV": 34.05,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-1147673",
+   "formula": "Cu3O4",
+   "nsites": 14,
+   "dftEHullMeV": 66.33,
+   "mlSignedMeV": 76.51,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-14549",
+   "formula": "CuO",
+   "nsites": 2,
+   "dftEHullMeV": 171.13,
+   "mlSignedMeV": 169.82,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O",
+   "id": "mp-600604",
+   "formula": "CuO2",
+   "nsites": 3,
+   "dftEHullMeV": 278.76,
+   "mlSignedMeV": 278.85,
+   "split": "test"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-1274279",
+   "formula": "FeO",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -35.91,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-19770",
+   "formula": "Fe2O3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -142.49,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-19306",
+   "formula": "Fe3O4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -7.01,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-715262",
+   "formula": "FeO",
+   "nsites": 4,
+   "dftEHullMeV": 9.28,
+   "mlSignedMeV": 5.07,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-759037",
+   "formula": "Fe9O10",
+   "nsites": 19,
+   "dftEHullMeV": 39.73,
+   "mlSignedMeV": 21.13,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-753682",
+   "formula": "FeO",
+   "nsites": 8,
+   "dftEHullMeV": 87.1,
+   "mlSignedMeV": 88.43,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O",
+   "id": "mp-755189",
+   "formula": "FeO",
+   "nsites": 4,
+   "dftEHullMeV": 113.49,
+   "mlSignedMeV": 82.2,
+   "split": "fit"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-19009",
+   "formula": "NiO",
+   "nsites": 2,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -87.71,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-656887",
+   "formula": "Ni3O4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -14.24,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-754806",
+   "formula": "Ni5O6",
+   "nsites": 11,
+   "dftEHullMeV": 40.71,
+   "mlSignedMeV": 21.69,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-35925",
+   "formula": "NiO2",
+   "nsites": 3,
+   "dftEHullMeV": 126.3,
+   "mlSignedMeV": 113.62,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-1220184",
+   "formula": "Ni5O11",
+   "nsites": 16,
+   "dftEHullMeV": 205.64,
+   "mlSignedMeV": 206.88,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-754800",
+   "formula": "Ni3O4",
+   "nsites": 14,
+   "dftEHullMeV": 41.21,
+   "mlSignedMeV": 33.83,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O",
+   "id": "mp-656884",
+   "formula": "Ni9O10",
+   "nsites": 19,
+   "dftEHullMeV": 46.65,
+   "mlSignedMeV": 14.78,
+   "split": "test"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-22408",
+   "formula": "CoO",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -137.43,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-1400906",
+   "formula": "CoO2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": 1.65,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-1271793",
+   "formula": "Co3O4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -89.66,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-550206",
+   "formula": "CoO2",
+   "nsites": 3,
+   "dftEHullMeV": 6.75,
+   "mlSignedMeV": -28.04,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-19079",
+   "formula": "CoO",
+   "nsites": 4,
+   "dftEHullMeV": 36.91,
+   "mlSignedMeV": 106.9,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-1281832",
+   "formula": "CoO2",
+   "nsites": 6,
+   "dftEHullMeV": 73.25,
+   "mlSignedMeV": -27.77,
+   "split": "fit"
+  },
+  {
+   "system": "Co-O",
+   "id": "mp-556750",
+   "formula": "CoO2",
+   "nsites": 3,
+   "dftEHullMeV": 163.03,
+   "mlSignedMeV": -28.04,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-19006",
+   "formula": "MnO",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -173.44,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-19395",
+   "formula": "MnO2",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -103.26,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-18759",
+   "formula": "Mn3O4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -90.23,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-25424",
+   "formula": "MnO2",
+   "nsites": 3,
+   "dftEHullMeV": 13.76,
+   "mlSignedMeV": 14.56,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-510408",
+   "formula": "MnO2",
+   "nsites": 6,
+   "dftEHullMeV": 29.75,
+   "mlSignedMeV": 20.12,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-1238899",
+   "formula": "MnO",
+   "nsites": 2,
+   "dftEHullMeV": 79.79,
+   "mlSignedMeV": 34.93,
+   "split": "test"
+  },
+  {
+   "system": "Mn-O",
+   "id": "mp-510732",
+   "formula": "MnO2",
+   "nsites": 6,
+   "dftEHullMeV": 168.06,
+   "mlSignedMeV": 163.83,
+   "split": "test"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-19094",
+   "formula": "VO2",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -25.84,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-25279",
+   "formula": "V2O5",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -57.77,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-1272338",
+   "formula": "V3O5",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -8.28,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-547074",
+   "formula": "VO2",
+   "nsites": 6,
+   "dftEHullMeV": 1.65,
+   "mlSignedMeV": 0.0,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-19184",
+   "formula": "VO",
+   "nsites": 4,
+   "dftEHullMeV": 21.84,
+   "mlSignedMeV": 14.04,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-1273331",
+   "formula": "VO",
+   "nsites": 8,
+   "dftEHullMeV": 62.57,
+   "mlSignedMeV": 14.04,
+   "split": "fit"
+  },
+  {
+   "system": "O-V",
+   "id": "mp-714944",
+   "formula": "VO2",
+   "nsites": 3,
+   "dftEHullMeV": 138.13,
+   "mlSignedMeV": 131.49,
+   "split": "fit"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-19177",
+   "formula": "CrO2",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -28.27,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-19399",
+   "formula": "Cr2O3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -315.14,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-21395",
+   "formula": "CrO2",
+   "nsites": 6,
+   "dftEHullMeV": 0.76,
+   "mlSignedMeV": 0.13,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-510421",
+   "formula": "CrO3",
+   "nsites": 8,
+   "dftEHullMeV": 45.98,
+   "mlSignedMeV": 19.33,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-1178416",
+   "formula": "CrO",
+   "nsites": 4,
+   "dftEHullMeV": 92.75,
+   "mlSignedMeV": 55.93,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-1009555",
+   "formula": "CrO2",
+   "nsites": 3,
+   "dftEHullMeV": 192.74,
+   "mlSignedMeV": 234.53,
+   "split": "test"
+  },
+  {
+   "system": "Cr-O",
+   "id": "mp-25302",
+   "formula": "CrO2",
+   "nsites": 3,
+   "dftEHullMeV": 207.55,
+   "mlSignedMeV": 173.62,
+   "split": "test"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-1215",
+   "formula": "Ti2O",
+   "nsites": 3,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -11.32,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-1071163",
+   "formula": "TiO",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -96.97,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-458",
+   "formula": "Ti2O3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -7.7,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-390",
+   "formula": "TiO2",
+   "nsites": 6,
+   "dftEHullMeV": 6.4,
+   "mlSignedMeV": 0.4,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-1217157",
+   "formula": "Ti3O4",
+   "nsites": 7,
+   "dftEHullMeV": 26.62,
+   "mlSignedMeV": 32.86,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-755264",
+   "formula": "TiO",
+   "nsites": 2,
+   "dftEHullMeV": 97.59,
+   "mlSignedMeV": 115.5,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ti",
+   "id": "mp-1426806",
+   "formula": "TiO2",
+   "nsites": 3,
+   "dftEHullMeV": 151.8,
+   "mlSignedMeV": 148.64,
+   "split": "fit"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-556911",
+   "formula": "FeF2",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -229.72,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-1213622",
+   "formula": "FeF6",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -98.7,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-22398",
+   "formula": "FeF3",
+   "nsites": 8,
+   "dftEHullMeV": 6.89,
+   "mlSignedMeV": -0.13,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-1181398",
+   "formula": "FeF3",
+   "nsites": 12,
+   "dftEHullMeV": 38.03,
+   "mlSignedMeV": 3.43,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-1396678",
+   "formula": "FeF4",
+   "nsites": 10,
+   "dftEHullMeV": 194.53,
+   "mlSignedMeV": 198.79,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-1181783",
+   "formula": "FeF3",
+   "nsites": 8,
+   "dftEHullMeV": 7.94,
+   "mlSignedMeV": -0.13,
+   "split": "test"
+  },
+  {
+   "system": "F-Fe",
+   "id": "mp-558852",
+   "formula": "FeF3",
+   "nsites": 12,
+   "dftEHullMeV": 11.1,
+   "mlSignedMeV": 3.42,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-1047437",
+   "formula": "Ca(CuO2)2",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -84.0,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-1147653",
+   "formula": "CaCu3O4",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -20.6,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-4826",
+   "formula": "CaCuO2",
+   "nsites": 4,
+   "dftEHullMeV": 15.6,
+   "mlSignedMeV": 7.87,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-754501",
+   "formula": "Ca(CuO)2",
+   "nsites": 10,
+   "dftEHullMeV": 37.19,
+   "mlSignedMeV": 38.59,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-1147779",
+   "formula": "CaCuO2",
+   "nsites": 8,
+   "dftEHullMeV": 70.12,
+   "mlSignedMeV": 68.06,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-1099873",
+   "formula": "CaCuO3",
+   "nsites": 5,
+   "dftEHullMeV": 162.48,
+   "mlSignedMeV": 158.85,
+   "split": "test"
+  },
+  {
+   "system": "Ca-Cu-O",
+   "id": "mp-1393403",
+   "formula": "Ca(CuO2)2",
+   "nsites": 14,
+   "dftEHullMeV": 240.48,
+   "mlSignedMeV": 257.74,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-5456",
+   "formula": "Sr2CuO3",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -26.84,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-754322",
+   "formula": "Sr2CuO4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -13.79,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-5787",
+   "formula": "SrCuO2",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -11.04,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-37514",
+   "formula": "SrCuO2",
+   "nsites": 4,
+   "dftEHullMeV": 14.62,
+   "mlSignedMeV": 7.25,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-753181",
+   "formula": "SrCu2O3",
+   "nsites": 12,
+   "dftEHullMeV": 27.01,
+   "mlSignedMeV": 12.19,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-5700",
+   "formula": "Sr2Cu3O5",
+   "nsites": 10,
+   "dftEHullMeV": 63.46,
+   "mlSignedMeV": 46.59,
+   "split": "test"
+  },
+  {
+   "system": "Cu-O-Sr",
+   "id": "mp-1218830",
+   "formula": "Sr2CuO3",
+   "nsites": 12,
+   "dftEHullMeV": 277.27,
+   "mlSignedMeV": 275.19,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-8790",
+   "formula": "Ba2CuO3",
+   "nsites": 6,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -18.82,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-997034",
+   "formula": "BaCuO2",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -14.3,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-7374",
+   "formula": "Ba(CuO)2",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -29.55,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-3988",
+   "formula": "BaCu3O4",
+   "nsites": 8,
+   "dftEHullMeV": 13.76,
+   "mlSignedMeV": 20.07,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-1147739",
+   "formula": "Ba(CuO)4",
+   "nsites": 18,
+   "dftEHullMeV": 25.77,
+   "mlSignedMeV": 19.94,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-752398",
+   "formula": "BaCuO2",
+   "nsites": 4,
+   "dftEHullMeV": 77.32,
+   "mlSignedMeV": 65.25,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Cu-O",
+   "id": "mp-1228668",
+   "formula": "Ba2(CuO2)3",
+   "nsites": 11,
+   "dftEHullMeV": 122.01,
+   "mlSignedMeV": 100.02,
+   "split": "test"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-20072",
+   "formula": "LaCuO2",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -15.71,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-1077929",
+   "formula": "La2CuO4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -4.28,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-3474",
+   "formula": "LaCuO3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -24.6,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-1076070",
+   "formula": "LaCuO3",
+   "nsites": 5,
+   "dftEHullMeV": 24.22,
+   "mlSignedMeV": 25.15,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-1223234",
+   "formula": "La2CuO4",
+   "nsites": 7,
+   "dftEHullMeV": 70.34,
+   "mlSignedMeV": 72.93,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-9416",
+   "formula": "La(CuO2)2",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -43.52,
+   "split": "fit"
+  },
+  {
+   "system": "Cu-La-O",
+   "id": "mp-1147637",
+   "formula": "La2Cu2O5",
+   "nsites": 18,
+   "dftEHullMeV": 37.92,
+   "mlSignedMeV": 35.8,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-19339",
+   "formula": "LaNiO3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -41.96,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-1284950",
+   "formula": "LaNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 19.89,
+   "mlSignedMeV": 0.0,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-1075921",
+   "formula": "LaNiO3",
+   "nsites": 5,
+   "dftEHullMeV": 35.18,
+   "mlSignedMeV": 32.79,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-21326",
+   "formula": "La2NiO4",
+   "nsites": 7,
+   "dftEHullMeV": 76.04,
+   "mlSignedMeV": 84.01,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-690517",
+   "formula": "La2NiO4",
+   "nsites": 14,
+   "dftEHullMeV": 194.26,
+   "mlSignedMeV": 194.94,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-551749",
+   "formula": "La3(NiO3)2",
+   "nsites": 11,
+   "dftEHullMeV": 201.93,
+   "mlSignedMeV": 196.82,
+   "split": "fit"
+  },
+  {
+   "system": "La-Ni-O",
+   "id": "mp-19298",
+   "formula": "La4Ni3O10",
+   "nsites": 17,
+   "dftEHullMeV": 34.76,
+   "mlSignedMeV": 39.09,
+   "split": "fit"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-762506",
+   "formula": "SrNiO3",
+   "nsites": 10,
+   "dftEHullMeV": 45.95,
+   "mlSignedMeV": 43.25,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-752649",
+   "formula": "SrNiO3",
+   "nsites": 5,
+   "dftEHullMeV": 69.95,
+   "mlSignedMeV": 43.25,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-19190",
+   "formula": "SrNiO2",
+   "nsites": 8,
+   "dftEHullMeV": 128.97,
+   "mlSignedMeV": 177.85,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-1101421",
+   "formula": "SrNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 47.98,
+   "mlSignedMeV": 43.26,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-1291939",
+   "formula": "SrNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 52.07,
+   "mlSignedMeV": 43.25,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-1299294",
+   "formula": "SrNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 53.71,
+   "mlSignedMeV": 43.25,
+   "split": "test"
+  },
+  {
+   "system": "Ni-O-Sr",
+   "id": "mp-1281591",
+   "formula": "SrNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 58.83,
+   "mlSignedMeV": 43.25,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-22106",
+   "formula": "NdNiO3",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -45.65,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-18737",
+   "formula": "Nd2NiO4",
+   "nsites": 14,
+   "dftEHullMeV": 74.0,
+   "mlSignedMeV": 81.0,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-19191",
+   "formula": "Nd2NiO4",
+   "nsites": 7,
+   "dftEHullMeV": 105.12,
+   "mlSignedMeV": 113.62,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-753278",
+   "formula": "Nd2NiO4",
+   "nsites": 7,
+   "dftEHullMeV": 207.04,
+   "mlSignedMeV": 143.0,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-765406",
+   "formula": "Nd2NiO4",
+   "nsites": 7,
+   "dftEHullMeV": 116.12,
+   "mlSignedMeV": 142.99,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-18738",
+   "formula": "Nd4Ni3O8",
+   "nsites": 15,
+   "dftEHullMeV": 241.99,
+   "mlSignedMeV": 243.63,
+   "split": "test"
+  },
+  {
+   "system": "Nd-Ni-O",
+   "id": "mp-1210181",
+   "formula": "Nd(NiO2)2",
+   "nsites": 14,
+   "dftEHullMeV": 256.83,
+   "mlSignedMeV": 271.58,
+   "split": "test"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-510624",
+   "formula": "SrFeO3",
+   "nsites": 5,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -13.72,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-19102",
+   "formula": "Sr2FeO4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -20.06,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-18924",
+   "formula": "Sr3(FeO3)2",
+   "nsites": 11,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -24.97,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-21145",
+   "formula": "SrFeO2",
+   "nsites": 4,
+   "dftEHullMeV": 13.64,
+   "mlSignedMeV": 29.1,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-1079306",
+   "formula": "Sr3Fe2O5",
+   "nsites": 20,
+   "dftEHullMeV": 81.75,
+   "mlSignedMeV": 90.95,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-18820",
+   "formula": "Sr3Fe2O7",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -3.56,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-O-Sr",
+   "id": "mp-21059",
+   "formula": "Sr4Fe4O11",
+   "nsites": 19,
+   "dftEHullMeV": 9.93,
+   "mlSignedMeV": -3.18,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-1078634",
+   "formula": "LaFeO3",
+   "nsites": 10,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -38.25,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-1180667",
+   "formula": "La3FeO6",
+   "nsites": 20,
+   "dftEHullMeV": 5.13,
+   "mlSignedMeV": -11.29,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-22590",
+   "formula": "LaFeO3",
+   "nsites": 20,
+   "dftEHullMeV": 27.77,
+   "mlSignedMeV": -10.04,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-1099626",
+   "formula": "La2Fe2O5",
+   "nsites": 18,
+   "dftEHullMeV": 91.76,
+   "mlSignedMeV": 78.16,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-552676",
+   "formula": "LaFeO3",
+   "nsites": 5,
+   "dftEHullMeV": 130.01,
+   "mlSignedMeV": 93.25,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-605340",
+   "formula": "LaFeO3",
+   "nsites": 20,
+   "dftEHullMeV": 291.89,
+   "mlSignedMeV": 73.68,
+   "split": "fit"
+  },
+  {
+   "system": "Fe-La-O",
+   "id": "mp-1181002",
+   "formula": "LaFeO3",
+   "nsites": 20,
+   "dftEHullMeV": 106.75,
+   "mlSignedMeV": 73.68,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-18921",
+   "formula": "NaCoO2",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -8.31,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-31126",
+   "formula": "Na3CoO3",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -49.99,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-18762",
+   "formula": "Na4CoO3",
+   "nsites": 16,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -10.66,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-867515",
+   "formula": "NaCoO2",
+   "nsites": 8,
+   "dftEHullMeV": 11.45,
+   "mlSignedMeV": 5.75,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-1276259",
+   "formula": "Na(CoO2)3",
+   "nsites": 10,
+   "dftEHullMeV": 35.16,
+   "mlSignedMeV": 0.0,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-1221066",
+   "formula": "NaCoO2",
+   "nsites": 4,
+   "dftEHullMeV": 97.37,
+   "mlSignedMeV": 44.43,
+   "split": "fit"
+  },
+  {
+   "system": "Co-Na-O",
+   "id": "mp-1101661",
+   "formula": "NaCoO2",
+   "nsites": 4,
+   "dftEHullMeV": 112.67,
+   "mlSignedMeV": 31.51,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-18798",
+   "formula": "Sr2Mn2O5",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -9.42,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-559975",
+   "formula": "SrMnO3",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -27.1,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-18978",
+   "formula": "Sr2MnO4",
+   "nsites": 7,
+   "dftEHullMeV": 6.58,
+   "mlSignedMeV": 2.14,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-19070",
+   "formula": "Sr3Mn2O7",
+   "nsites": 12,
+   "dftEHullMeV": 28.05,
+   "mlSignedMeV": 21.91,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-1281727",
+   "formula": "Sr2Mn2O5",
+   "nsites": 18,
+   "dftEHullMeV": 57.15,
+   "mlSignedMeV": 61.02,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-1208638",
+   "formula": "SrMn2O6",
+   "nsites": 9,
+   "dftEHullMeV": 197.8,
+   "mlSignedMeV": 187.55,
+   "split": "fit"
+  },
+  {
+   "system": "Mn-O-Sr",
+   "id": "mp-19001",
+   "formula": "SrMnO3",
+   "nsites": 20,
+   "dftEHullMeV": 3.06,
+   "mlSignedMeV": 7.8,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-22391",
+   "formula": "Sr3V2O7",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -3.51,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-19386",
+   "formula": "Sr3V2O8",
+   "nsites": 13,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -65.5,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-18717",
+   "formula": "SrVO3",
+   "nsites": 5,
+   "dftEHullMeV": 39.1,
+   "mlSignedMeV": 10.44,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-1217837",
+   "formula": "SrV4O10",
+   "nsites": 15,
+   "dftEHullMeV": 22.64,
+   "mlSignedMeV": 18.04,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-18972",
+   "formula": "Sr2VO4",
+   "nsites": 7,
+   "dftEHullMeV": 25.7,
+   "mlSignedMeV": -7.75,
+   "split": "fit"
+  },
+  {
+   "system": "O-Sr-V",
+   "id": "mp-21303",
+   "formula": "Sr4V3O10",
+   "nsites": 17,
+   "dftEHullMeV": 46.98,
+   "mlSignedMeV": 2.34,
+   "split": "fit"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-38280",
+   "formula": "LiTiO2",
+   "nsites": 8,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -7.36,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-5670",
+   "formula": "LiTi2O4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -18.75,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-9172",
+   "formula": "Li4TiO4",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -22.29,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-36864",
+   "formula": "Li2TiO3",
+   "nsites": 12,
+   "dftEHullMeV": 10.79,
+   "mlSignedMeV": 11.2,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-25417",
+   "formula": "LiTiO2",
+   "nsites": 4,
+   "dftEHullMeV": 21.96,
+   "mlSignedMeV": 23.29,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-1235941",
+   "formula": "LiTiO2",
+   "nsites": 4,
+   "dftEHullMeV": 85.8,
+   "mlSignedMeV": 86.58,
+   "split": "test"
+  },
+  {
+   "system": "Li-O-Ti",
+   "id": "mp-675334",
+   "formula": "LiTi2O4",
+   "nsites": 7,
+   "dftEHullMeV": 143.37,
+   "mlSignedMeV": 143.87,
+   "split": "test"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-1228030",
+   "formula": "Ba4Bi2O",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -69.66,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-28670",
+   "formula": "Ba2Bi2O5",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -113.62,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-559051",
+   "formula": "BaBiO3",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -22.08,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-22942",
+   "formula": "BaBiO3",
+   "nsites": 10,
+   "dftEHullMeV": 0.07,
+   "mlSignedMeV": 0.96,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-545783",
+   "formula": "BaBiO3",
+   "nsites": 5,
+   "dftEHullMeV": 21.21,
+   "mlSignedMeV": 22.33,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-755667",
+   "formula": "Ba4Bi3O11",
+   "nsites": 18,
+   "dftEHullMeV": 52.02,
+   "mlSignedMeV": 49.57,
+   "split": "fit"
+  },
+  {
+   "system": "Ba-Bi-O",
+   "id": "mp-35915",
+   "formula": "BaBi2O5",
+   "nsites": 8,
+   "dftEHullMeV": 111.54,
+   "mlSignedMeV": 109.73,
+   "split": "fit"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-578610",
+   "formula": "NaMoO2",
+   "nsites": 4,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -1.29,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-18852",
+   "formula": "Na2MoO4",
+   "nsites": 14,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -87.84,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-22730",
+   "formula": "Na2MoO4",
+   "nsites": 14,
+   "dftEHullMeV": 17.86,
+   "mlSignedMeV": 15.2,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-1040471",
+   "formula": "NaMoO3",
+   "nsites": 5,
+   "dftEHullMeV": 96.34,
+   "mlSignedMeV": 86.12,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-1099875",
+   "formula": "Na2Mo2O5",
+   "nsites": 18,
+   "dftEHullMeV": 131.39,
+   "mlSignedMeV": 128.17,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-1097718",
+   "formula": "Na2Mo2O5",
+   "nsites": 18,
+   "dftEHullMeV": 200.74,
+   "mlSignedMeV": 127.92,
+   "split": "test"
+  },
+  {
+   "system": "Mo-Na-O",
+   "id": "mp-1210288",
+   "formula": "Na3MoO4",
+   "nsites": 16,
+   "dftEHullMeV": 15.8,
+   "mlSignedMeV": 20.34,
+   "split": "test"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-4596",
+   "formula": "Sr2RuO4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -16.37,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-1079784",
+   "formula": "Sr(RuO3)2",
+   "nsites": 18,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -57.85,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-22390",
+   "formula": "SrRuO3",
+   "nsites": 20,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -7.23,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-34212",
+   "formula": "SrRuO3",
+   "nsites": 10,
+   "dftEHullMeV": 4.93,
+   "mlSignedMeV": 3.96,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-4346",
+   "formula": "SrRuO3",
+   "nsites": 5,
+   "dftEHullMeV": 41.34,
+   "mlSignedMeV": 36.85,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-33797",
+   "formula": "Sr(RuO3)2",
+   "nsites": 9,
+   "dftEHullMeV": 164.8,
+   "mlSignedMeV": 142.62,
+   "split": "fit"
+  },
+  {
+   "system": "O-Ru-Sr",
+   "id": "mp-4525",
+   "formula": "SrRuO3",
+   "nsites": 10,
+   "dftEHullMeV": 10.37,
+   "mlSignedMeV": 7.47,
+   "split": "fit"
+  },
+  {
+   "system": "F-K-Ni",
+   "id": "mp-560976",
+   "formula": "KNiF3",
+   "nsites": 5,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -20.93,
+   "split": "fit"
+  },
+  {
+   "system": "F-K-Ni",
+   "id": "mp-556546",
+   "formula": "K2NiF4",
+   "nsites": 7,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -4.52,
+   "split": "fit"
+  },
+  {
+   "system": "F-K-Ni",
+   "id": "mp-605034",
+   "formula": "K2NiF6",
+   "nsites": 9,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -174.83,
+   "split": "fit"
+  },
+  {
+   "system": "F-K-Ni",
+   "id": "mp-1111140",
+   "formula": "K3NiF6",
+   "nsites": 10,
+   "dftEHullMeV": 42.44,
+   "mlSignedMeV": 11.19,
+   "split": "fit"
+  },
+  {
+   "system": "F-K-Ni",
+   "id": "mp-560449",
+   "formula": "K3Ni2F7",
+   "nsites": 12,
+   "dftEHullMeV": 0.0,
+   "mlSignedMeV": -0.76,
+   "split": "fit"
+  },
+  {
+   "system": "As-Fe-La-O",
+   "id": "mp-1281007",
+   "formula": "LaFeAsO",
+   "nsites": 16,
+   "dftEHullMeV": 172.22,
+   "mlSignedMeV": 216.46,
+   "split": "fit"
+  },
+  {
+   "system": "As-Fe-La-O",
+   "id": "mp-20287",
+   "formula": "LaFeAsO",
+   "nsites": 16,
+   "dftEHullMeV": 184.2,
+   "mlSignedMeV": 216.47,
+   "split": "fit"
+  },
+  {
+   "system": "As-Fe-La-O",
+   "id": "mp-1286896",
+   "formula": "LaFeAsO",
+   "nsites": 16,
+   "dftEHullMeV": 186.47,
+   "mlSignedMeV": 216.46,
+   "split": "fit"
+  },
+  {
+   "system": "As-Fe-Nd-O",
+   "id": "mp-622621",
+   "formula": "NdFeAsO",
+   "nsites": 8,
+   "dftEHullMeV": 280.93,
+   "mlSignedMeV": 269.33,
+   "split": "test"
+  }
+ ],
+ "systemsDone": [
+  "H-Li",
+  "H-Na",
+  "H-K",
+  "H-Mg",
+  "H-Ca",
+  "H-Sr",
+  "H-Ba",
+  "Al-H",
+  "H-Y",
+  "H-La",
+  "H-Ti",
+  "H-Zr",
+  "H-Pd",
+  "Al-H-Li",
+  "Al-H-Na",
+  "Fe-H-Mg",
+  "Co-H-Mg",
+  "H-Mg-Ni",
+  "H-K-Pt",
+  "H-Na-Pd",
+  "H-Mg-Ru",
+  "H-Ir-Na",
+  "H-Rh-Sr",
+  "B-Mg",
+  "B-Ca",
+  "B-Sr",
+  "Al-B",
+  "B-Ti",
+  "B-Nb",
+  "B-Y",
+  "B-La",
+  "C-Ti",
+  "C-Nb",
+  "C-Fe",
+  "C-Mo",
+  "C-Ca",
+  "C-Y",
+  "B-C",
+  "B-C-Mg",
+  "B-C-Li",
+  "B-C-Ca",
+  "B-C-Sc",
+  "B-C-Y",
+  "Ge-Nb",
+  "Al-Nb",
+  "Nb-Sn",
+  "Si-V",
+  "Ba-Si",
+  "As-Ca-Fe",
+  "Ba-Sb-V",
+  "Cu-O",
+  "Fe-O",
+  "Ni-O",
+  "Co-O",
+  "Mn-O",
+  "O-V",
+  "Cr-O",
+  "O-Ti",
+  "F-Fe",
+  "Ca-Cu-O",
+  "Cu-O-Sr",
+  "Ba-Cu-O",
+  "Cu-La-O",
+  "La-Ni-O",
+  "Ni-O-Sr",
+  "Nd-Ni-O",
+  "Fe-O-Sr",
+  "Fe-La-O",
+  "Co-Na-O",
+  "Mn-O-Sr",
+  "O-Sr-V",
+  "Li-O-Ti",
+  "Ba-Bi-O",
+  "Mo-Na-O",
+  "O-Ru-Sr",
+  "F-K-Ni",
+  "As-Fe-La-O",
+  "As-Fe-Nd-O"
+ ]
+}

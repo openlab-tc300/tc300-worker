@@ -1,0 +1,1 @@
+{"name": "SrB3C3", "mpId": null, "how": "made at ~50 GPa, recovered to ambient: Zhu et al., Sci. Adv. 6, eaay8361 (2020); CIF from tc300-ideas control", "formula": "Sr(BC)3", "family": "bc-framework", "mlEHullMeV": 356.9, "mlEHullMPOnlyMeV": 356.9, "dftEHullMeV_MP": null, "imaginaryModes": 0, "nGenerated": 0, "runtimeS": 64}

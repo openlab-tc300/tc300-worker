@@ -1,0 +1,15 @@
+# Hull completion: MP-only vs completed hull (ML-computed, approximate — not DFT)
+
+| candidate | E_hull MP-only | signed MP-only | E_hull completed | signed completed | generated (kept/tried) | generated phases on the completed hull | imag. | status (live) | statusV2 (local) | hull confidence |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Mg2H6Ir | 0.0 | -264.5 | 0.0 | -73.2 | 22/30 | Mg3H6Ir (gen:mp-707836:Na->Mg;), MgH3Ir (gen:mp-1017629:Ni->Ir;), Mg3H6Ir (gen:mp-722890:Li->Mg;), Mg3H6Ir (gen:mp-24747:Na->Mg;Rh->Ir;), Mg3H6Ir (gen:mp-733455:Li->Mg;Rh->Ir;) | 0 | ml_stable | ml_stable | low |
+| Ca2H6Ir | 0.0 | -281.8 | 0.0 | -67.0 | 20/30 | Ca3(H6Ir)2 (gen:mp-643047:Ba->Ca;), Ca3H6Ir (gen:mp-707836:Na->Ca;), Ca3H6Ir (gen:mp-24747:Na->Ca;Rh->Ir;) | 0 | ml_stable | ml_stable | low |
+| Mg2CoH6 | 0.0 | -50.6 | 0.0 | -50.6 | 21/29 | none | 0 | ml_stable | ml_stable | low |
+| Na2H6Au | 36.4 | 36.4 | 93.3 | 93.3 | 23/28 | Na2H4Au (gen:mp-697096:Pt->Au;), Na2H2Au (gen:mp-23954:Pd->Au;), NaH2Au (gen:mp-1147649:Li->Na;Ni->Au;), Na2H4Au (gen:mp-643260:Pd->Au;), Na2H2Au (gen:mp-644136:Li->Na;Pt->Au;), Na2H4Au (gen:mp-1223664:K->Na;Pt->Au;), Na2H2Au (gen:mp-644389:Li->Na;Pd->Au;), Na2H4Au (gen:mp-643257:K->Na;Pd->Au;) | 0 | refuted | refuted | medium |
+| Sr2H6Au | 25.9 | 25.9 | 43.3 | 43.3 | 20/23 | Sr2H6Au (gen:mp-1208839:Pt->Au;), SrH3Au (gen:mp-1207079:Pd->Au;), Sr2H6Au (gen:mp-1147709:Cu->Au;), Sr2H6Au (gen:mp-643253:Ba->Sr;Pt->Au;), SrH3Au (gen:mp-1207169:Ca->Sr;Pd->Au;), Sr2H6Au (gen:mp-1022726:Ba->Sr;Cu->Au;), SrH3Au (gen:mp-1207078:Ca->Sr;Ni->Au;) | 0 | ml_stable | ml_stable | medium |
+| Ca2H6Au | 0.0 | -13.3 | 10.4 | 10.4 | 25/27 | CaH3Au (gen:mp-1207169:Pd->Au;), CaH2Au (gen:mp-1227045:Pd->Au;), Ca2H6Au (gen:mp-1208839:Pt->Au;Sr->Ca;), CaH3Au (gen:mp-1207078:Ni->Au;), Ca2H6Au (gen:mp-1147709:Cu->Au;Sr->Ca;), Ca2H6Au (gen:mp-643253:Ba->Ca;Pt->Au;), CaH3Au (gen:mp-1207079:Pd->Au;Sr->Ca;), CaH3Au (gen:mp-1017629:Mg->Ca;Ni->Au;), Ca2H6Au (gen:mp-1022726:Ba->Ca;Cu->Au;), CaH2Au (gen:mp-1017509:Mg->Ca;Ni->Au;), CaH3Au (gen:mp-1147650:Cu->Au;K->Ca;) | 0 | ml_stable | ml_stable | medium |
+| Ba2H6Au | 49.5 | 49.5 | 82.2 | 82.2 | 20/22 | Ba2H6Au (gen:mp-643253:Pt->Au;), Ba2H6Au (gen:mp-1022726:Cu->Au;), Ba2H6Au (gen:mp-1208839:Pt->Au;Sr->Ba;), Ba2H6Au (gen:mp-1147709:Cu->Au;Sr->Ba;) | 0 | refuted | refuted | medium |
+| Rb2CuH6 | 48.8 | 48.8 | 91.5 | 91.5 | 28/30 | Rb3CuH5 (gen:mp-643651:Zn->Cu;), Rb2CuH4 (gen:mp-697575:Zn->Cu;), Rb2CuH4 (gen:mp-695998:K->Rb;Zn->Cu;), Rb3CuH5 (gen:mp-643270:K->Rb;Zn->Cu;), Rb2CuH4 (gen:mp-1181768:Cs->Rb;Zn->Cu;), Rb3CuH5 (gen:mp-643702:Cs->Rb;Zn->Cu;), Rb3CuH5 (gen:mp-1184118:Cd->Cu;Cs->Rb;) | 0 | refuted | refuted | medium |
+| Ca(FeAs)2 | 0.0 | 0.0 | 0.0 | 0.0 | 12/12 | Ca(FeAs3)4 (gen:mp-1214761:Ba->Ca;Ru->Fe;) | 0 | ml_stable | ml_stable | medium |
+| BaV3Sb5 | 0.0 | -87.1 | 0.0 | -87.1 | 1/1 | none | 0 | ml_stable | ml_stable | low |
+| CaCuO2 | 1.9 | 1.9 | 1.9 | None | 0/0 | none | 0 | ml_stable | ml_stable | high |

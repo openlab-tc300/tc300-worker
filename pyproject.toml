@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tc300-worker"
+version = "0.1.0"
+description = "Volunteer compute worker for OpenLab · Tc = 300 K (Stage 1: ML stability screen, ML-computed, approximate — not DFT)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "mace-torch>=0.3.10",           # MACE-MPA-0 (Stage 2) and MACE-MP-0b3 (legacy), MIT
+  "orb-models>=0.7",              # Orb v3, the Stage-1 model since 2026-12-12, Apache-2.0
+  "scipy",
+  "ase>=3.23",
+  "pymatgen>=2024.6",
+  "phonopy>=2.26",
+  "requests>=2.31",
+  "numpy",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+stage2 = []                    # (kept so "pip install .[stage2]" still works; Orb is now a core dependency)
+
+[project.scripts]
+tc300-worker = "tc300_worker.cli:main"
+
+[tool.setuptools]
+packages = ["tc300_worker"]

@@ -1,0 +1,285 @@
+{
+ "label": "ML-computed, approximate \u2014 not DFT",
+ "rule": "limit = max ML E_hull of synthesized controls in the family, rounded up to 10 meV, never below 50; applied only when >= 3 controls of the family sit above 50 meV",
+ "limitsMeV": {
+  "hydride": 50.0,
+  "bc-framework": 50.0,
+  "other": 150.0
+ },
+ "families": {
+  "hydride": {
+   "nControls": 4,
+   "nAbove50": 0,
+   "maxMLEHullMeV": 5.5,
+   "candidateLimitMeV": 50.0,
+   "applied": false,
+   "controls": [
+    "gamma-MgH2",
+    "alpha-AlH3",
+    "gamma-AlH3",
+    "LiAlH4"
+   ]
+  },
+  "bc-framework": {
+   "nControls": 1,
+   "nAbove50": 1,
+   "maxMLEHullMeV": 356.9,
+   "candidateLimitMeV": 360.0,
+   "applied": false,
+   "controls": [
+    "SrB3C3"
+   ]
+  },
+  "other": {
+   "nControls": 12,
+   "nAbove50": 5,
+   "maxMLEHullMeV": 142.4,
+   "candidateLimitMeV": 150.0,
+   "applied": true,
+   "controls": [
+    "Fe3C (cementite)",
+    "Fe5C2 (Hagg carbide)",
+    "Co2C",
+    "Co3C",
+    "Ni3C",
+    "diamond C",
+    "cubic BN",
+    "Nb3Ge (A15)",
+    "Nb3Si (A15)",
+    "Nb3Al (A15)",
+    "Ba8Si46 (clathrate I)",
+    "Ge136 (clathrate II)"
+   ]
+  }
+ },
+ "mlVsDftError": {
+  "n": 16,
+  "meanMLminusDFT": -23.0,
+  "sd": 28.9,
+  "maxAbs": 86.3
+ },
+ "controls": [
+  {
+   "name": "SrB3C3",
+   "mpId": null,
+   "how": "made at ~50 GPa, recovered to ambient: Zhu et al., Sci. Adv. 6, eaay8361 (2020); CIF from tc300-ideas control",
+   "formula": "Sr(BC)3",
+   "family": "bc-framework",
+   "mlEHullMeV": 356.9,
+   "mlEHullMPOnlyMeV": 356.9,
+   "dftEHullMeV_MP": null,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 64
+  },
+  {
+   "name": "Fe3C (cementite)",
+   "mpId": "mp-510623",
+   "how": "cementite, in every steel",
+   "formula": "Fe3C",
+   "family": "other",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 56.1,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 36
+  },
+  {
+   "name": "Fe5C2 (Hagg carbide)",
+   "mpId": "mp-2794",
+   "how": "Hagg carbide, Fischer-Tropsch catalysts",
+   "formula": "Fe5C2",
+   "family": "other",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 59.2,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 65
+  },
+  {
+   "name": "Co2C",
+   "mpId": "mp-22488",
+   "how": "synthesized (e.g. Co2C nanoparticles), metastable carbide",
+   "formula": "Co2C",
+   "family": "other",
+   "mlEHullMeV": 94.2,
+   "mlEHullMPOnlyMeV": 94.2,
+   "dftEHullMeV_MP": 109.1,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 45
+  },
+  {
+   "name": "Co3C",
+   "mpId": "mp-20925",
+   "how": "synthesized metastable carbide",
+   "formula": "Co3C",
+   "family": "other",
+   "mlEHullMeV": 82.2,
+   "mlEHullMPOnlyMeV": 82.2,
+   "dftEHullMeV_MP": 131.0,
+   "imaginaryModes": 2,
+   "nGenerated": 0,
+   "runtimeS": 55
+  },
+  {
+   "name": "Ni3C",
+   "mpId": "mp-7586",
+   "how": "synthesized metastable carbide",
+   "formula": "Ni3C",
+   "family": "other",
+   "mlEHullMeV": 80.7,
+   "mlEHullMPOnlyMeV": 80.7,
+   "dftEHullMeV_MP": 58.9,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 67
+  },
+  {
+   "name": "diamond C",
+   "mpId": "mp-66",
+   "how": "diamond, metastable vs graphite at ambient",
+   "formula": "C",
+   "family": "other",
+   "mlEHullMeV": 142.4,
+   "mlEHullMPOnlyMeV": 142.4,
+   "dftEHullMeV_MP": 138.3,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 11
+  },
+  {
+   "name": "cubic BN",
+   "mpId": "mp-1639",
+   "how": "c-BN, high-pressure synthesis, metastable at ambient",
+   "formula": "BN",
+   "family": "other",
+   "mlEHullMeV": 17.3,
+   "mlEHullMPOnlyMeV": 17.3,
+   "dftEHullMeV_MP": 77.4,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 218
+  },
+  {
+   "name": "Nb3Ge (A15)",
+   "mpId": "mp-1373",
+   "how": "A15 Nb3Ge (Tc 23 K), sputtered films, metastable",
+   "formula": "Nb3Ge",
+   "family": "other",
+   "mlEHullMeV": 47.1,
+   "mlEHullMPOnlyMeV": 47.1,
+   "dftEHullMeV_MP": 53.7,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 103
+  },
+  {
+   "name": "Nb3Si (A15)",
+   "mpId": "mp-10229",
+   "how": "A15 Nb3Si, high-pressure / explosive synthesis, metastable",
+   "formula": "Nb3Si",
+   "family": "other",
+   "mlEHullMeV": 104.9,
+   "mlEHullMPOnlyMeV": 104.9,
+   "dftEHullMeV_MP": 111.8,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 68
+  },
+  {
+   "name": "Nb3Al (A15)",
+   "mpId": "mp-796",
+   "how": "A15 Nb3Al (Tc 18 K), quenched",
+   "formula": "Nb3Al",
+   "family": "other",
+   "mlEHullMeV": 45.3,
+   "mlEHullMPOnlyMeV": 45.3,
+   "dftEHullMeV_MP": 46.1,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 41
+  },
+  {
+   "name": "Ba8Si46 (clathrate I)",
+   "mpId": "mp-640551",
+   "how": "high-pressure synthesized clathrate (Tc 8 K)",
+   "formula": "Ba4Si23",
+   "family": "other",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 86.3,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 105
+  },
+  {
+   "name": "Ge136 (clathrate II)",
+   "mpId": "mp-1198022",
+   "how": "guest-free Ge clathrate, Guloy et al., Nature 443, 320 (2006)",
+   "formula": "Ge",
+   "family": "other",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 24.9,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 13
+  },
+  {
+   "name": "gamma-MgH2",
+   "mpId": "mp-23711",
+   "how": "high-pressure / ball-milled orthorhombic MgH2, metastable",
+   "formula": "MgH2",
+   "family": "hydride",
+   "mlEHullMeV": 1.4,
+   "mlEHullMPOnlyMeV": 1.4,
+   "dftEHullMeV_MP": 0.7,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 29
+  },
+  {
+   "name": "alpha-AlH3",
+   "mpId": "mp-23933",
+   "how": "alane, synthesized, metastable at ambient (slow H2 loss)",
+   "formula": "AlH3",
+   "family": "hydride",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 9.1,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 22
+  },
+  {
+   "name": "gamma-AlH3",
+   "mpId": "mp-570130",
+   "how": "gamma-alane polymorph, synthesized",
+   "formula": "AlH3",
+   "family": "hydride",
+   "mlEHullMeV": 5.5,
+   "mlEHullMPOnlyMeV": 5.5,
+   "dftEHullMeV_MP": 12.9,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 50
+  },
+  {
+   "name": "LiAlH4",
+   "mpId": "mp-27653",
+   "how": "lithium alanate, commercial reagent",
+   "formula": "LiAlH4",
+   "family": "hydride",
+   "mlEHullMeV": 0.0,
+   "mlEHullMPOnlyMeV": 0.0,
+   "dftEHullMeV_MP": 13.1,
+   "imaginaryModes": 0,
+   "nGenerated": 0,
+   "runtimeS": 81
+  }
+ ],
+ "computeS": 0
+}

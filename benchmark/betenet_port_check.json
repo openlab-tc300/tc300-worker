@@ -1,0 +1,16 @@
+{
+ "cpd": {
+  "n": 101,
+  "pearson_lambda": 0.9932,
+  "spearman_lambda": 0.9916,
+  "median_abs_diff_lambda": 0.0104,
+  "median_rel_a2F_L1_diff": 0.0802
+ },
+ "cso": {
+  "n": 101,
+  "pearson_lambda": 0.9917,
+  "spearman_lambda": 0.9779,
+  "median_abs_diff_lambda": 0.0152,
+  "median_rel_a2F_L1_diff": 0.1116
+ }
+}
