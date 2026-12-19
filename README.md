@@ -1,7 +1,7 @@
 # tc300-worker
 
 Volunteer compute worker for **OpenLab · T<sub>c</sub> = 300 K**, the open search for a superconductor that
-works at room temperature and ambient pressure (https://lovely-pie-745ca3.netlify.app).
+works at room temperature and ambient pressure (https://tc300.org).
 
 This is **Stage 1: the ML stability screen**. Every number it produces is labelled
 
